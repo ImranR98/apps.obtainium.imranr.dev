@@ -1,0 +1,16 @@
+{
+    "config": {
+        "id": "com.bringyour.network",
+        "url": "https://github.com/urnetwork/android",
+        "author": "urnetwork",
+        "name": "URnetwork"
+    },
+    "icon": "https://avatars.githubusercontent.com/u/179774072?s=48&v=4",
+    "categories": [
+        "vpn",
+        "utilities"
+    ],
+    "description": {
+        "en": "An encrypted proxy network app that exits through members' residential connections instead of datacenter IP ranges. No logs, and audited by Cure53."
+    }
+}
