@@ -30,6 +30,9 @@
         "maps_and_navigation"
     ],
     "description": {
-        "en": "GPS Navigation, Offline Maps and Crowd-sourced Traffic."
+        "en": "Privacy-first navigation with offline maps, live traffic and turn-by-turn directions for driving, walking, cycling and public transit.",
+        "de": "Navigation mit Datenschutz an erster Stelle: Offline-Karten, Live-Verkehr und Schritt-für-Schritt-Anweisungen für Auto, zu Fuß, Fahrrad und öffentliche Verkehrsmittel.",
+        "es": "Navegación que prioriza la privacidad, con mapas sin conexión, tráfico en tiempo real e indicaciones paso a paso para coche, a pie, en bicicleta y en transporte público.",
+        "fr": "Navigation respectueuse de la vie privée, avec cartes hors ligne, trafic en temps réel et guidage pas à pas en voiture, à pied, à vélo et en transports en commun."
     }
 }
