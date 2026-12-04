@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "com.urbandroid.dontkillmyapp",
+        "url": "https://f-droid.org/packages/com.urbandroid.dontkillmyapp/",
+        "author": "Urbandroid Team",
+        "name": "DontKillMyApp (DKMA)"
+    },
+    "icon": "https://play-lh.googleusercontent.com/OkTEjrlJbdtTg7FiCRz12xaS7NwauIJfXE5ZkG3DG9r80h2pmHRrWGxW3xClNxhOHGf8aDtnAzBhYpjB5PMLSA=s0?imgmax=0",
+    "categories": [
+        "miscellaneous"
+    ],
+    "description": {
+        "en": "The official DontKillMyApp app is here - make apps finally work properly even if you do not own a Pixel."
+    }
+}
