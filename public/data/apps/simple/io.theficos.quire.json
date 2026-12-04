@@ -1,11 +1,11 @@
 {
     "config": {
         "id": "io.theficos.quire",
-        "url": "https://github.com/vitofico/quire",
+        "url": "https://github.com/vitofico/quinio",
         "author": "vitofico",
-        "name": "Quire"
+        "name": "Quinio"
     },
-    "icon": "https://raw.githubusercontent.com/vitofico/quire/main/fastlane/metadata/android/en-US/images/icon.png",
+    "icon": "https://raw.githubusercontent.com/vitofico/quinio/main/fastlane/metadata/android/en-US/images/icon.png",
     "categories": [
         "document_and_pdf_viewer"
     ],
