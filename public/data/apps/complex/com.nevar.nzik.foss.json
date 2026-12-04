@@ -1,0 +1,19 @@
+{
+  "configs": [
+    {
+      "id": "com.nevar.nzik.foss",
+      "url": "https://github.com/N-Zik-Group/N-Zik",
+      "author": "N-Zik-Group",
+      "name": "N-Zik (FOSS)",
+      "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"versionDetection\":true,\"apkFilterRegEx\":\"N-Zik-foss\\\\.apk\"}",
+      "altLabel": "foss"
+    }
+  ],
+  "icon": "https://raw.githubusercontent.com/N-Zik-Group/N-Zik/main/assets/design/N-Zik%202027/app.png",
+  "categories": [
+    "music"
+  ],
+  "description": {
+    "en": "N-Zik is a multilingual YouTube Music client built with performance improvements, UI/UX refinement, and new features."
+  }
+}
