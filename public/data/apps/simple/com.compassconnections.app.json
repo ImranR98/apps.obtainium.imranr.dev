@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "com.compassconnections.app",
+        "url": "https://github.com/CompassConnections/Compass",
+        "author": "CompassConnections",
+        "name": "Compass"
+    },
+    "icon": "https://www.compassmeet.com/icons/icon-512x512.png",
+    "categories": [
+        "community_clients"
+    ],
+    "description": {
+        "en": "A free, open-source directory of long written profiles for finding a life partner and close friends."
+    }
+}
