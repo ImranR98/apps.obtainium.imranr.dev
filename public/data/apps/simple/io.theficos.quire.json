@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "io.theficos.quire",
+        "url": "https://github.com/vitofico/quinio",
+        "author": "vitofico",
+        "name": "Quinio"
+    },
+    "icon": "https://raw.githubusercontent.com/vitofico/quinio/main/fastlane/metadata/android/en-US/images/icon.png",
+    "categories": [
+        "document_and_pdf_viewer"
+    ],
+    "description": {
+        "en": "EPUB reader for Android with local file import and optional library and reading progress sync through a self-hosted server."
+    }
+}
