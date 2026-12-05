@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "ai.offgridmobile",
+        "url": "https://github.com/off-grid-ai/OGAM",
+        "author": "off-grid-ai",
+        "name": "Off Grid AI Mobile"
+    },
+    "icon": "https://raw.githubusercontent.com/off-grid-ai/OGAM/main/ios/OffgridMobile/Images.xcassets/AppIcon.appiconset/icon-180.png",
+    "categories": [
+        "utilities"
+    ],
+    "description": {
+        "en": "Offline AI on your phone: local LLM chat, vision, speech-to-text and image generation. No account, nothing leaves the device."
+    }
+}
