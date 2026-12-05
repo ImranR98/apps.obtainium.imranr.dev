@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "org.ungoogled.chromium.stable",
+        "url": "https://github.com/ungoogled-software/ungoogled-chromium-android",
+        "author": "ungoogled-software",
+        "name": "Ungoogled Chromium"
+    },
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ungoogled-chromium_logo.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+    "categories": [
+        "browser"
+    ],
+    "description": {
+        "en": "Android build for ungoogled-chromium"
+    }
+}
