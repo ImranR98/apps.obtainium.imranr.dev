@@ -2,5 +2,14 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "github>ImranR98/Infra//renovate-preset"
+  ],
+  "packageRules": [
+    {
+      "description": "astro check supports TypeScript ^5 || ^6 only; hold 7.x until it supports 7",
+      "matchPackageNames": [
+        "typescript"
+      ],
+      "allowedVersions": "<7"
+    }
   ]
 }
