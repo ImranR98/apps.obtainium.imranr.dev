@@ -1,0 +1,29 @@
+{
+    "configs": [
+        {
+            "id": "com.yugahashimoto.andcode",
+            "url": "https://github.com/yuga-hashimoto/and-code",
+            "author": "yuga-hashimoto",
+            "name": "AndCode",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^and-code-v[0-9.]+-release\\\\.apk$\"}",
+            "altLabel": "GitHub"
+        },
+        {
+            "id": "com.yugahashimoto.andcode",
+            "url": "https://github.com/yuga-hashimoto/and-code",
+            "author": "yuga-hashimoto",
+            "name": "AndCode",
+            "additionalSettings": "{\"apkFilterRegEx\":\"fdroid-release\\\\.apk$\"}",
+            "altLabel": "GitHub (F-Droid variant)"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/yuga-hashimoto/and-code/main/fastlane/metadata/android/en-US/images/icon.png",
+    "categories": [
+        "research_and_development",
+        "utilities"
+    ],
+    "description": {
+        "en": "Native Android GUI for AI coding agents (Claude Code, OpenAI Codex, OpenCode, and Google Antigravity) running locally via PRoot or remotely.",
+        "ja": "Claude Code、OpenAI Codex、OpenCode、Google AntigravityをAndroid端末上（PRoot）またはリモートで操作できるネイティブGUIアプリ。"
+    }
+}
