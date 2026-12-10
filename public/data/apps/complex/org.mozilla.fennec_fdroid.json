@@ -2,30 +2,30 @@
     "configs": [
         {
             "id": "org.mozilla.fennec_fdroid",
-            "url": "https://f-droid.org/packages/org.mozilla.fennec_fdroid",
+            "url": "https://f-droid.org/packages/org.mozilla.fennec_fdroid/",
             "author": "F-Droid",
             "name": "Fennec F-Droid",
-            "additionalSettings": "{\"apkFilterRegEx\":\"_\\\\d+20\\\\.apk$\"}",
-            "altLabel": "arm64-v8a"
+            "altLabel": "armeabi-v7a",
+            "additionalSettings": "{\"apkFilterRegEx\":\"_\\\\d+00\\\\.apk$\"}"
         },
         {
             "id": "org.mozilla.fennec_fdroid",
-            "url": "https://f-droid.org/packages/org.mozilla.fennec_fdroid",
+            "url": "https://f-droid.org/packages/org.mozilla.fennec_fdroid/",
             "author": "F-Droid",
             "name": "Fennec F-Droid",
-            "additionalSettings": "{\"apkFilterRegEx\":\"_\\\\d+00\\\\.apk$\"}",
-            "altLabel": "armeabi-v7a"
+            "altLabel": "x86_64",
+            "additionalSettings": "{\"apkFilterRegEx\":\"_\\\\d+10\\\\.apk$\"}"
         },
         {
             "id": "org.mozilla.fennec_fdroid",
-            "url": "https://f-droid.org/packages/org.mozilla.fennec_fdroid",
+            "url": "https://f-droid.org/packages/org.mozilla.fennec_fdroid/",
             "author": "F-Droid",
             "name": "Fennec F-Droid",
-            "additionalSettings": "{\"apkFilterRegEx\":\"_\\\\d+10\\\\.apk$\"}",
-            "altLabel": "x86_64"
+            "altLabel": "arm64-v8a",
+            "additionalSettings": "{\"apkFilterRegEx\":\"_\\\\d+20\\\\.apk$\"}"
         }
     ],
-    "icon": "https://f-droid.org/repo/org.mozilla.fennec_fdroid/en-US/icon_RCxqbONQXgoTeWvoYAQjC0nmDVTlBoCXvzZ1Rx27gRM=.png",
+    "icon": "https://f-droid.org/repo/org.mozilla.fennec_fdroid/en-US/icon.png",
     "categories": [
         "browser",
         "privacy_and_anonymity"

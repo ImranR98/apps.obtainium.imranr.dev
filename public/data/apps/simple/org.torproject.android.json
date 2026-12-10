@@ -1,0 +1,20 @@
+{
+    "config": {
+        "id": "org.torproject.android",
+        "url": "https://github.com/guardianproject/orbot-android",
+        "author": "Guardian Project",
+        "name": "Orbot"
+    },
+    "icon": "https://play-lh.googleusercontent.com/2vkwZrqD2khU1xOx_OG_ijPL7Trndjfr7BMKJpKBoEGYXIjaGmCZIdSCsWZwd_BwUWQRKUiWEDljgL1_U9g-zg=s0?imgmax=0",
+    "categories": [
+        "privacy_and_anonymity",
+        "vpn"
+    ],
+    "description": {
+        "en": "Tor on Android",
+        "de": "Tor auf Android",
+        "nl": "Tor op Android",
+        "no": "Tor på Android",
+        "sv": "Tor på Android"
+    }
+}
