@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "com.uvindu.linroid",
+        "url": "https://github.com/uvindusl/Linroid",
+        "author": "Uvindu",
+        "name": "Linroid"
+    },
+    "icon": "https://github.com/user-attachments/assets/3238640a-978e-4493-bce5-46870e549bba",
+    "categories": [
+        "synchronisation"
+    ],
+    "description": {
+        "en": "A modern Material 3 Android client for KDE Connect"
+    }
+}
