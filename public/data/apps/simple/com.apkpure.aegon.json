@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "com.apkpure.aegon",
+        "url": "https://apkpure.com/apkpure/com.apkpure.aegon",
+        "author": "APKPure",
+        "name": "APKPure"
+    },
+    "icon": "https://image-eo.winudf.com/v2/image/YWRtaW5fU2xpY2UgMS5wbmdfMTUzOTE1MjYwNTY0MQ/icon.png?fakeurl=1&type=.png",
+    "categories": [
+        "downloader_and_manager"
+    ],
+    "description": {
+        "en": "APKPure is an Android app store that helps you discover, download, and update apps and games worldwide."
+    }
+}

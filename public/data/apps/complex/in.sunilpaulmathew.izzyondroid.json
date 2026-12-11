@@ -1,0 +1,25 @@
+{
+    "configs": [
+        {
+            "id": "in.sunilpaulmathew.izzyondroid",
+            "url": "https://gitlab.com/sunilpaulmathew/izzyondroid",
+            "author": "Sunil Paul Mathew M.",
+            "name": "IzzyOnDroid (unofficial)",
+            "altLabel": "built and signed by the original developer"
+        },
+        {
+            "id": "in.sunilpaulmathew.izzyondroid",
+            "url": "https://f-droid.org/packages/in.sunilpaulmathew.izzyondroid/",
+            "author": "Sunil Paul Mathew M.",
+            "name": "IzzyOnDroid (unofficial)",
+            "altLabel": "built and signed by F-Droid"
+        }
+    ],
+    "icon": "https://f-droid.org/repo/in.sunilpaulmathew.izzyondroid/en-US/icon.png",
+    "categories": [
+        "downloader_and_manager"
+    ],
+    "description": {
+        "en": "An unofficial client for IzzyOnDroid F-Droid Repository!"
+    }
+}
