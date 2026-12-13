@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "me.magnum.melonds.nightly",
+            "url": "https://github.com/rafaelvcaetano/melonDS-android",
+            "author": "Rafael V. Caetano",
+            "name": "melonDS Nightly",
+            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":false,\"filterReleaseTitlesByRegEx\":\"^Nightly.Build$\",\"useLatestAssetDateAsReleaseDate\":true,\"versionExtractionRegEx\":\"nightly\\\\-release\",\"releaseDateAsVersion\":true}"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/rafaelvcaetano/melonDS-android/c03c02f0af7d8728cb5e74b0cffbbc444e19be8e/app/src/nightly/res/mipmap-xxxhdpi/ic_launcher.png",
+    "categories": [
+        "emulator"
+    ],
+    "description": {
+        "en": "Android port of melonDS, a DS and DSi emulator."
+    }
+}

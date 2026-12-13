@@ -3,15 +3,21 @@
         {
             "id": "com.aurora.store",
             "url": "https://auroraoss.com/api/files",
-            "author": "auroraoss.com",
+            "author": "Aurora OSS",
             "name": "Aurora Store",
-            "preferredApkIndex": 0,
-            "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"/downloads/AuroraStore/Release/AuroraStore-\\\\d\\\\.\\\\d\\\\.\\\\d\\\\.apk\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\\\\d\\\\.\\\\d\\\\.\\\\d\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false}",
-            "overrideSource": null
+            "altLabel": "built and signed by the original developer",
+            "additionalSettings": "{\"customLinkFilterRegex\":\"/downloads/AuroraStore/Release/AuroraStore-\\\\d\\\\.\\\\d\\\\.\\\\d\\\\.apk\",\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"\\\\d\\\\.\\\\d\\\\.\\\\d\"}"
+        },
+        {
+            "id": "com.aurora.store",
+            "url": "https://f-droid.org/packages/com.aurora.store/",
+            "author": "Aurora OSS",
+            "name": "Aurora Store",
+            "altLabel": "built and signed by F-Droid"
         }
     ],
-    "icon": "https://gitlab.com/uploads/-/system/project/avatar/6922885/icon.png",
     "apkVerificationLocation": "https://auroraoss.com/aurora-store",
+    "icon": "https://auroraoss.com/downloads/Assets/Icons/com.aurora.store.png",
     "categories": [
         "downloader_and_manager"
     ],

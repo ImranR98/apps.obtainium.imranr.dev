@@ -1,0 +1,28 @@
+{
+    "configs": [
+        {
+            "id": "website.leifs.delta.foss",
+            "url": "https://github.com/Delta-Icons/android",
+            "author": "Delta Icons",
+            "name": "Delta FOSS",
+            "altLabel": "release",
+            "additionalSettings": "{\"apkFilterRegEx\":\"delta-foss-v[0-9]+\\\\.[0-9]+\\\\.[0-9]+\\\\.apk\",\"appName\":\"Delta (FOSS)\",\"appAuthor\":\"Delta Icons\",\"about\":\"FOSS Flavor\",\"filterReleaseTitlesByRegEx\":\"^v[0-9]+\\\\.[0-9]+\\\\.[0-9]+$\",\"fallbackToOlderReleases\":true}"
+        },
+        {
+            "id": "website.leifs.delta.foss",
+            "url": "https://github.com/Delta-Icons/android",
+            "author": "Delta Icons",
+            "name": "Delta FOSS",
+            "altLabel": "beta",
+            "additionalSettings": "{\"includePrereleases\":true,\"apkFilterRegEx\":\"delta-foss-v[0-9]+\\\\.[0-9]+\\\\.[0-9]+-beta\\\\.[0-9]+\\\\.apk\",\"appName\":\"Delta (FOSS) β\",\"appAuthor\":\"Delta Icons\",\"about\":\"FOSS Flavor (Beta)\",\"filterReleaseTitlesByRegEx\":\"^v[0-9]+\\\\.[0-9]+\\\\.[0-9]+-beta\\\\.[0-9]+$\",\"fallbackToOlderReleases\":true}"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/Delta-Icons/android/b2d5989d8a03d732d403fdc175c1ac3a2a8edcab/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "categories": [
+        "icon_packs",
+        "wallpapers"
+    ],
+    "description": {
+        "en": "Minimalistic pastel icons"
+    }
+}

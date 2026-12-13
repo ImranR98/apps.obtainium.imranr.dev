@@ -3,51 +3,43 @@
         {
             "id": "pan.alexander.tordnscrypt.stable",
             "url": "https://github.com/Gedsh/InviZible",
-            "author": "Gedsh",
-            "name": "InviZible Lite",
-            "preferredApkIndex": 0,
-            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Stable\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"releaseTitleAsVersion\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"_arm64\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\"}",
-            "overrideSource": null,
-            "altLabel": "arm64"
+            "author": "Oleksandr Garmatin",
+            "name": "InviZible Stable",
+            "altLabel": "armeabi-v7a",
+            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Stable\",\"apkFilterRegEx\":\"\\\\d\\\\.apk$\"}"
         },
         {
             "id": "pan.alexander.tordnscrypt.stable",
             "url": "https://github.com/Gedsh/InviZible",
-            "author": "Gedsh",
-            "name": "InviZible Lite",
-            "preferredApkIndex": 0,
-            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Stable\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"releaseTitleAsVersion\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"_arm64\",\"invertAPKFilter\":true,\"autoApkFilterByArch\":true,\"appName\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\"}",
-            "overrideSource": null,
-            "altLabel": "universal"
+            "author": "Oleksandr Garmatin",
+            "name": "InviZible Stable",
+            "altLabel": "arm64-v8a",
+            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Stable\",\"apkFilterRegEx\":\"\\\\d_arm64\\\\.apk$\"}"
         },
         {
-            "id": "pan.alexander.tordnscrypt",
+            "id": "pan.alexander.tordnscrypt.stable",
             "url": "https://github.com/Gedsh/InviZible",
-            "author": "Gedsh",
-            "name": "InviZible Beta",
-            "preferredApkIndex": 0,
-            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Beta\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"releaseTitleAsVersion\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"_arm64\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\"}",
-            "overrideSource": null,
-            "altLabel": "arm64"
+            "author": "Oleksandr Garmatin",
+            "name": "InviZible Stable",
+            "altLabel": "x86_64",
+            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Stable\",\"apkFilterRegEx\":\"\\\\d_x86_64\\\\.apk$\"}"
         },
         {
-            "id": "pan.alexander.tordnscrypt",
-            "url": "https://github.com/Gedsh/InviZible",
-            "author": "Gedsh",
-            "name": "InviZible Beta",
-            "preferredApkIndex": 0,
-            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Beta\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"releaseTitleAsVersion\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"_arm64\",\"invertAPKFilter\":true,\"autoApkFilterByArch\":true,\"appName\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\"}",
-            "overrideSource": null,
-            "altLabel": "universal"
+            "id": "pan.alexander.tordnscrypt.stable",
+            "url": "https://f-droid.org/packages/pan.alexander.tordnscrypt.stable/",
+            "author": "Oleksandr Garmatin",
+            "name": "InviZible Stable",
+            "altLabel": "armeabi-v7a / arm64-v8a (F-Droid)",
+            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"apkFilterRegEx\":\"\"}"
         }
     ],
-    "icon": "https://raw.githubusercontent.com/Gedsh/InviZible/refs/heads/master/tordnscrypt/src/lite/res/mipmap-xxxhdpi/ic_launcher.webp",
+    "icon": "https://raw.githubusercontent.com/Gedsh/InviZible/fcdf3b4d84bf87bdd5bb86383367c8426a3cb993/tordnscrypt/src/main/ic_launcher-playstore.png",
     "categories": [
         "firewall",
         "privacy_and_anonymity",
         "vpn"
     ],
     "description": {
-        "en": "InviZible Lite: online privacy and security via Tor, DNSCrypt and I2P."
+        "en": "Combine the strengths of Tor, DNSCrypt, and I2P, for security and anonymity"
     }
 }

@@ -1,0 +1,22 @@
+{
+    "configs": [
+        {
+            "id": "de.spiritcroc.riotx.fcm",
+            "url": "https://s2.spiritcroc.de/fdroid/repo?appId=de.spiritcroc.riotx.fcm",
+            "author": "SpiritCroc's Apps",
+            "name": "SchildiChat[g]",
+            "preferredApkIndex": 0,
+            "overrideSource": "FDroidRepo",
+            "altLabel": "Google Play Store Stable (SpiritCroc)",
+            "additionalSettings": "{\"appIdOrName\":\"de.spiritcroc.riotx.fcm\"}"
+        }
+    ],
+    "icon": "https://schildi.chat/img/SchildiChat.svg",
+    "categories": [
+        "community_clients"
+    ],
+    "description": {
+        "de": "OpenSource-Matrix Client. Zu den Unterschieden siehe https://schildi.chat/android/",
+        "en": "OpenSource-Matrix Client. For the differences, see https://schildi.chat/android/"
+    }
+}

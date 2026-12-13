@@ -5,15 +5,16 @@
             "url": "https://protonapps.com/protondrive-android",
             "author": "Proton AG",
             "name": "Proton Drive",
-            "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"APKLinkHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false}"
+            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\"}",
         }
     ],
-    "icon": "https://play-lh.googleusercontent.com/AvaTTF1BKzC6BiGR9BI6i6_Cyow4OTl_xRrjZY1pUIxQBMO2zRJtRDralcmm-V5IRQY=s96",
     "apkVerificationLocation": "https://protonapps.com/protondrive-android#hash",
+    "icon": "https://play-lh.googleusercontent.com/VQyox7uaA1_m7iaYgEmLp7e_OESrto7sV3LRBcQO8z69DrC1WtTAA3lt7CwJo96kTSlxYslpn84da1awa9L_mg=s0?imgmax=0",
     "categories": [
         "synchronisation"
     ],
     "description": {
-        "en": "Secure cloud storage for your Android devices."
+        "en": "Proton Drive is private, secure cloud storage for your photos, docs, and videos, with simple sharing and file transfer.",
+        "de": "Proton Drive bietet privaten und sicheren Cloud-Speicher für deine Dateien, Fotos und Videos – mit einfachem Teilen und Zugreifen."
     }
 }

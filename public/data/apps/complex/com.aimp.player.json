@@ -2,14 +2,33 @@
     "configs": [
         {
             "id": "com.aimp.player",
-            "url": "https://www.aimp.ru/?do=download&os=android",
+            "url": "https://aimp.ru/?do=download&os=android",
             "author": "Artem Izmaylov",
             "name": "AIMP",
-            "apkUrls": "[[\"https://www.aimp.ru/?do=download.file&id=13\"]]",
-            "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"do=download.file&id=13\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"requestHeader\":[],\"defaultPseudoVersioningMethod\":\"APKLinkHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"button_download_android[\\\\s\\\\S]{0,300}?v([0-9]+\\\\.[0-9]+\\\\.[0-9]+)\",\"matchGroupToUse\":\"$1\",\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"An old-school, ad-free, playlist-based audio player for Android\",\"refreshBeforeDownload\":true}"
+            "apkUrls": "[[\"https://aimp.ru/?do=download.file&id=13\"]]",
+            "altLabel": "Standard",
+            "additionalSettings": "{\"customLinkFilterRegex\":\"\\\\?do\\\\=download\\\\.file\\\\&id\\\\=13\",\"versionExtractWholePage\":true,\"defaultPseudoVersioningMethod\":\"ETag\",\"releaseDateRegEx\":\"button_download_android[\\\\s\\\\S]{0,300}?v(\\\\d+\\\\.\\\\d+\\\\.\\\\d+).{1,2}\\\\(((\\\\d{2}.){2}\\\\d{4})\\\\)\",\"releaseDateMatchGroup\":\"$2\",\"releaseDateDateFormat\":\"dd.MM.yyyy\",\"versionExtractionRegEx\":\"button_download_android[\\\\s\\\\S]{0,300}?v(\\\\d+\\\\.\\\\d+\\\\.\\\\d+)\",\"matchGroupToUse\":\"$1\"}"
+        },
+        {
+            "id": "com.aimp.player",
+            "url": "https://aimp.ru/?do=download&os=android",
+            "author": "Artem Izmaylov",
+            "name": "AIMP",
+            "apkUrls": "[[\"https://aimp.ru/?do=download.file&id=20\"]]",
+            "altLabel": "Unlimited (no-saf)",
+            "additionalSettings": "{\"customLinkFilterRegex\":\"\\\\?do\\\\=download\\\\.file\\\\&id\\\\=20\",\"versionExtractWholePage\":true,\"defaultPseudoVersioningMethod\":\"ETag\",\"releaseDateRegEx\":\"button_download_android[\\\\s\\\\S]{0,300}?v(\\\\d+\\\\.\\\\d+\\\\.\\\\d+).{1,2}\\\\(((\\\\d{2}.){2}\\\\d{4})\\\\)\",\"releaseDateMatchGroup\":\"$2\",\"releaseDateDateFormat\":\"dd.MM.yyyy\",\"versionExtractionRegEx\":\"button_download_android[\\\\s\\\\S]{0,300}?v(\\\\d+\\\\.\\\\d+\\\\.\\\\d+)\",\"matchGroupToUse\":\"$1\"}"
+        },
+        {
+            "id": "com.aimp.player",
+            "url": "https://aimp.ru/?do=download&os=android",
+            "author": "Artem Izmaylov",
+            "name": "AIMP",
+            "apkUrls": "[[\"https://aimp.ru/?do=download.file&id=22\"]]",
+            "altLabel": "Beta",
+            "additionalSettings": "{\"customLinkFilterRegex\":\"\\\\?do\\\\=download\\\\.file\\\\&id\\\\=22\",\"versionExtractWholePage\":true,\"defaultPseudoVersioningMethod\":\"ETag\",\"releaseDateRegEx\":\"\\\\<h1\\\\>AIMP.v(\\\\d+\\\\.\\\\d+\\\\.\\\\d+.Beta.\\\\d+)\\\\<\\\\/h1\\\\>\\\\<h2\\\\>Release.date\\\\:.((\\\\d{2}.){2}\\\\d{4})\\\\<br\\\\/\\\\>\",\"releaseDateMatchGroup\":\"$2\",\"releaseDateDateFormat\":\"dd.MM.yyyy\",\"versionExtractionRegEx\":\"\\\\<h1\\\\>AIMP.v(\\\\d+\\\\.\\\\d+\\\\.\\\\d+.Beta.\\\\d+)\\\\<\\\\/h1\\\\>\",\"matchGroupToUse\":\"$1\"}"
         }
     ],
-    "icon": "https://play-lh.googleusercontent.com/-JkPRxESEsV-NNwIRtK9Rz9scr0dbSG1ZbjqYlD-Fnuc_XlU4gJXK6O3T2GakXChKLw",
+    "icon": "https://aimp.ru/v2/theme/images/header-logo.svg",
     "categories": [
         "music"
     ],
