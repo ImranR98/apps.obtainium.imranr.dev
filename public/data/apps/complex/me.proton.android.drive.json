@@ -5,7 +5,7 @@
             "url": "https://protonapps.com/protondrive-android",
             "author": "Proton AG",
             "name": "Proton Drive",
-            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\"}",
+            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\"}"
         }
     ],
     "apkVerificationLocation": "https://protonapps.com/protondrive-android#hash",

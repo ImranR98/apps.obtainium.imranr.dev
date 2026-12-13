@@ -5,7 +5,7 @@
             "url": "https://protonapps.com/protoncalendar-android",
             "author": "Proton AG",
             "name": "Proton Calendar",
-            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\"}",
+            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\"}"
         }
     ],
     "apkVerificationLocation": "https://protonapps.com/protoncalendar-android#hash",
