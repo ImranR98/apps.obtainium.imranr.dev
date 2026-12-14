@@ -1,0 +1,20 @@
+{
+    "configs": [
+        {
+            "id": "com.zedsecure.vpn",
+            "url": "https://github.com/CluvexStudio/ZedSecure",
+            "author": "CluvexStudio",
+            "name": "ZedSecure",
+            "preferredApkIndex": 0,
+            "overrideSource": "GitHub"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/CluvexStudio/ZedSecure/main/docs/assets/icon.png",
+    "categories": [
+        "vpn"
+    ],
+    "description": {
+        "en": "Multi-core VPN client for Android and desktop",
+        "fa": "کارخواه چند هسته‌ای شبکه‌ی مجازی خصوصی برای اندروید و میزکار"
+    }
+}
