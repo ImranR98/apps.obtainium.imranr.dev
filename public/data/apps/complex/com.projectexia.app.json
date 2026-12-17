@@ -1,0 +1,22 @@
+{
+    "configs": [
+        {
+            "id": "com.projectexia.app",
+            "url": "https://projectexia.com",
+            "author": "Project Exia",
+            "name": "Exia",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"customLinkFilterRegex\":\"Exia-\\\\d+\\\\.\\\\d+\\\\.\\\\d+\\\\.apk$\",\"versionExtractionRegEx\":\"Exia-(\\\\d+\\\\.\\\\d+\\\\.\\\\d+)\\\\.apk\",\"matchGroupToUse\":\"1\"}",
+            "overrideSource": "HTML"
+        }
+    ],
+    "icon": "https://projectexia.com/apple-touch-icon.png",
+    "categories": [
+        "anime_and_manga",
+        "media_frontends",
+        "video_player"
+    ],
+    "description": {
+        "en": "Manga, anime, TV and movies in one library, with Stremio addons, Mihon extensions, downloads, AniList and MyAnimeList tracking and sync with iPhone, iPad, Mac and Apple TV."
+    }
+}
