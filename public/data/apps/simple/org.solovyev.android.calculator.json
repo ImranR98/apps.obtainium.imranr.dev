@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "org.solovyev.android.calculator",
+        "url": "https://f-droid.org/packages/org.solovyev.android.calculator/",
+        "author": "Sergey Solovyev, Marcus",
+        "name": "Calculator++"
+    },
+    "icon": "https://play-lh.googleusercontent.com/otQkZJAoWeUJHIBfXBzIiDsyZOLRxJkmyL8XoQpSpTEjAUr7xPqNuOQgzjhoRbBR1lAw2GgJvc6MU57ln81C_5c=s0?imgmax=0",
+    "categories": [
+        "calculator"
+    ],
+    "description": {
+        "en": "Scientific calculator with sleek interface and powerful capabilities"
+    }
+}
