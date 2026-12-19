@@ -5,7 +5,7 @@
         "author": "ungoogled-software",
         "name": "Ungoogled Chromium"
     },
-    "icon": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ungoogled-chromium_logo.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ungoogled-chromium_logo.webp",
     "categories": [
         "browser"
     ],
