@@ -1,0 +1,16 @@
+{
+    "config": {
+        "id": "dev.diego.expanda",
+        "url": "https://github.com/diegomarzaa/expanda",
+        "author": "diegomarzaa",
+        "name": "Expanda"
+    },
+    "icon": "https://raw.githubusercontent.com/diegomarzaa/expanda/main/docs/expanda-readme-icon.png",
+    "categories": [
+        "utilities"
+    ],
+    "description": {
+        "en": "Offline Android text expander with Espanso YAML support, reusable snippets and text actions.",
+        "es": "Expansor de texto sin conexión para Android con plantillas, acciones y compatibilidad con YAML de Espanso."
+    }
+}
