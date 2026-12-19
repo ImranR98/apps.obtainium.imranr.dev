@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.tuya.smartlife",
+            "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+            "author": "FiorenMas",
+            "name": "Smart Life (FiorenMas / amfakh)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^smart-life-amfakh\\\\.apk$\",\"autoApkFilterByArch\":true,\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "utilities"
+    ],
+    "description": {
+        "en": "Unofficial Smart Life build with amfakh patches, distributed by FiorenMas. Manage compatible smart home devices. Some features require MicroG RE."
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.flightradar24free",
+            "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+            "author": "FiorenMas",
+            "name": "Flightradar24 (FiorenMas / jagjordi)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^flightradar24-arm64-v8a-jagjordi\\\\.apk$\",\"autoApkFilterByArch\":true,\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "maps_and_navigation"
+    ],
+    "description": {
+        "en": "Unofficial Flightradar24 build with jagjordi patches, distributed by FiorenMas. View flight tracking and aircraft information."
+    }
+}

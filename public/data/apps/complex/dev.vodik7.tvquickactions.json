@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "dev.vodik7.tvquickactions",
+            "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+            "author": "FiorenMas",
+            "name": "tvQuickActions Pro (FiorenMas / 6zev)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^tvquickactions-pro-6zev\\\\.apk$\",\"autoApkFilterByArch\":true,\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "automation"
+    ],
+    "description": {
+        "en": "Unofficial tvQuickActions Pro build with 6zev patches, distributed by FiorenMas. Customize remote-control actions on Android TV using the Pro edition."
+    }
+}

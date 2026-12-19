@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "net.techet.netanalyzerlite.an",
+            "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+            "author": "FiorenMas",
+            "name": "Network Analyzer (FiorenMas / hxreborn)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^network-analyzer-hxreborn\\\\.apk$\",\"autoApkFilterByArch\":true,\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "utilities"
+    ],
+    "description": {
+        "en": "Unofficial Network Analyzer build with hxreborn patches, distributed by FiorenMas. Inspect network connections and diagnose connectivity."
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.medium.reader",
+            "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+            "author": "FiorenMas",
+            "name": "Medium (FiorenMas / bufferk)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^medium-arm64-v8a-bufferk\\\\.apk$\",\"autoApkFilterByArch\":true,\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "rss_readers"
+    ],
+    "description": {
+        "en": "Unofficial Medium build with bufferk patches, distributed by FiorenMas. Read articles and stories on Medium."
+    }
+}
