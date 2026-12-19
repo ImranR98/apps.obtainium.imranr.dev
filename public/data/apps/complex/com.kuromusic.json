@@ -1,0 +1,19 @@
+{
+  "configs": [
+    {
+      "id": "com.kuromusic",
+      "url": "https://github.com/KiritoAPT2/KuroMusic",
+      "author": "KiritoAPT2",
+      "name": "KuroMusic",
+      "additionalSettings": "{\"apkFilterRegEx\": \"^KuroMusic\\\\.apk$\"}"
+    }
+  ],
+  "icon": "https://github.com/KiritoAPT2.png",
+  "categories": [
+    "music"
+  ],
+  "description": {
+    "en": "Material You music player and YouTube Music client with synced lyrics, Aurora background and offline downloads.",
+    "es": "Reproductor de música y cliente de YouTube Music con Material You, letras sincronizadas, fondo Aurora y descargas offline."
+  }
+}
