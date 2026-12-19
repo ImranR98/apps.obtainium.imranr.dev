@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "dev.seerr.mobileapp",
+        "url": "https://github.com/seerr-team/mobile-app",
+        "author": "seerr-team",
+        "name": "Seerr"
+    },
+    "icon": "https://raw.githubusercontent.com/seerr-team/mobile-app/refs/heads/main/assets/images/ios_icon.png",
+    "categories": [
+        "media_frontends"
+    ],
+    "description": {
+        "en": "Mobile app for Seerr, an open-source media request and discovery manager for Jellyfin, Plex, and Emby."
+    }
+}
