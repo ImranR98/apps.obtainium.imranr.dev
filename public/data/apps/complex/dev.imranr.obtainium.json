@@ -4,20 +4,11 @@
             "id": "dev.imranr.obtainium",
             "url": "https://github.com/ImranR98/Obtainium",
             "author": "ImranR98",
-            "name": "Obtainium",
-            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"fdroid\",\"invertAPKFilter\":true,\"autoApkFilterByArch\":true,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false}",
-            "altLabel": "GitHub"
-        },
-        {
-            "id": "dev.imranr.obtainium.fdroid",
-            "url": "https://github.com/ImranR98/Obtainium",
-            "author": "ImranR98",
-            "name": "Obtainium",
-            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"fdroid\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false}",
-            "altLabel": "GitHub (F-Droid variant)"
+            "name": "Obtainium [GitHub build]",
+            "additionalSettings": "{\"apkFilterRegEx\":\"fdroid\",\"invertAPKFilter\":true}"
         }
     ],
-    "icon": "https://github.com/ImranR98/Obtainium/raw/main/assets/graphics/icon_small.png",
+    "icon": "https://raw.githubusercontent.com/ImranR98/Obtainium/9bac74aadda2c033875503e0bf1bbe739f354a7d/assets/graphics/icon_small.png",
     "categories": [
         "downloader_and_manager"
     ],

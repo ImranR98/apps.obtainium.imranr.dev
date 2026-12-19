@@ -1,0 +1,28 @@
+{
+    "configs": [
+        {
+            "id": "website.leifs.delta.fossdc",
+            "url": "https://github.com/Delta-Icons/android",
+            "author": "Delta Icons",
+            "name": "Delta FOSS DC",
+            "altLabel": "release",
+            "additionalSettings": "{\"apkFilterRegEx\":\"delta-fossdc-v[0-9]+\\\\.[0-9]+\\\\.[0-9]+\\\\.apk\",\"appName\":\"Delta (FOSSDC)\",\"appAuthor\":\"Delta Icons\",\"about\":\"FOSS Flavor with a dynamic Clock\",\"filterReleaseTitlesByRegEx\":\"^v[0-9]+\\\\.[0-9]+\\\\.[0-9]+$\",\"fallbackToOlderReleases\":true}"
+        },
+        {
+            "id": "website.leifs.delta.fossdc",
+            "url": "https://github.com/Delta-Icons/android",
+            "author": "Delta Icons",
+            "name": "Delta FOSS DC",
+            "altLabel": "beta",
+            "additionalSettings": "{\"includePrereleases\":true,\"apkFilterRegEx\":\"delta-fossdc-v[0-9]+\\\\.[0-9]+\\\\.[0-9]+-beta\\\\.[0-9]+\\\\.apk\",\"appName\":\"Delta (FOSSDC) β\",\"appAuthor\":\"Delta Icons\",\"about\":\"FOSS Flavor with a Dynamic Clock (Beta)\",\"filterReleaseTitlesByRegEx\":\"^v[0-9]+\\\\.[0-9]+\\\\.[0-9]+-beta\\\\.[0-9]+$\",\"fallbackToOlderReleases\":true}"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/Delta-Icons/android/b2d5989d8a03d732d403fdc175c1ac3a2a8edcab/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "categories": [
+        "icon_packs",
+        "wallpapers"
+    ],
+    "description": {
+        "en": "Minimalistic pastel icons"
+    }
+}

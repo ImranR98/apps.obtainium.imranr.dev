@@ -1,0 +1,59 @@
+{
+    "configs": [
+        {
+            "id": "com.nevar.nzik",
+            "url": "https://github.com/N-Zik-Group/N-Zik",
+            "author": "N-Zik-Group",
+            "name": "N-Zik",
+            "altLabel": "Release64 (arm64-v8a + x86_64)",
+            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^v\\\\d+\\\\.\\\\d+\\\\.\\\\d+\\\\-\\\\d\\\\{8\\\\}\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-release64\\\\.apk$\"}"
+        },
+        {
+            "id": "com.nevar.nzik",
+            "url": "https://github.com/N-Zik-Group/N-Zik",
+            "author": "N-Zik-Group",
+            "name": "N-Zik",
+            "altLabel": "Release32 (armeabi-v7a + x86)",
+            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^v\\\\d+\\\\.\\\\d+\\\\.\\\\d+\\\\-\\\\d\\\\{8\\\\}\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-release32\\\\.apk$\"}"
+        },
+        {
+            "id": "com.nevar.nzik",
+            "url": "https://github.com/N-Zik-Group/N-Zik",
+            "author": "N-Zik-Group",
+            "name": "N-Zik",
+            "altLabel": "Minified64 (arm64-v8a + x86_64)",
+            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^v\\\\d+\\\\.\\\\d+\\\\.\\\\d+\\\\-\\\\d\\\\{8\\\\}\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-minified64\\\\.apk$\"}"
+        },
+        {
+            "id": "com.nevar.nzik",
+            "url": "https://github.com/N-Zik-Group/N-Zik",
+            "author": "N-Zik-Group",
+            "name": "N-Zik",
+            "altLabel": "Minified32 (armeabi-v7a + x86)",
+            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^v\\\\d+\\\\.\\\\d+\\\\.\\\\d+\\\\-\\\\d\\\\{8\\\\}\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-minified32\\\\.apk$\"}"
+        },
+        {
+            "id": "com.nevar.nzik",
+            "url": "https://github.com/N-Zik-Group/N-Zik",
+            "author": "N-Zik-Group",
+            "name": "N-Zik",
+            "altLabel": "Beta64 (arm64-v8a + x86_64)",
+            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"-beta\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-beta\\\\.apk$\"}"
+        },
+        {
+            "id": "com.nevar.nzik",
+            "url": "https://github.com/N-Zik-Group/N-Zik",
+            "author": "N-Zik-Group",
+            "name": "N-Zik",
+            "altLabel": "Beta32 (armeabi-v7a + x86)",
+            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"-beta\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-beta32\\\\.apk$\"}"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/N-Zik-Group/N-Zik/6cf93c0b76a0fa86d989a3ab8af7505d4bb1e1f6/assets/design/N-Zik%202027/N-Zik.svg",
+    "categories": [
+        "music"
+    ],
+    "description": {
+        "en": "N-Zik is a multilingual YouTube Music client built with performance improvements, UI/UX refinement, and new features."
+    }
+}

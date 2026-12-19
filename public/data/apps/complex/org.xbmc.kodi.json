@@ -2,89 +2,90 @@
     "configs": [
         {
             "id": "org.xbmc.kodi",
+            "url": "https://f-droid.org/packages/org.xbmc.kodi/",
+            "author": "Kodi Foundation",
+            "name": "Kodi",
+            "altLabel": "F-Droid build"
+        },
+        {
+            "id": "org.xbmc.kodi",
             "url": "https://mirrors.kodi.tv/releases/android/arm64-v8a/",
             "author": "Kodi Foundation",
             "name": "Kodi",
-            "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"kodi-([^-]+)-\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"_beta|_rc\",\"invertAPKFilter\":true,\"autoApkFilterByArch\":true,\"appName\":\"Kodi\",\"appAuthor\":\"Kodi Foundation\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":true}",
-            "pinned": false,
-            "releaseDate": null,
-            "changeLog": null,
-            "overrideSource": "HTML",
-            "allowIdChange": false,
-            "altLabel": "arm64-v8a"
+            "altLabel": "Stable (arm64-v8a)",
+            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"kodi-([^-]+)-\",\"matchGroupToUse\":\"$1\",\"apkFilterRegEx\":\"_beta|_rc\",\"invertAPKFilter\":true}"
         },
         {
             "id": "org.xbmc.kodi",
             "url": "https://mirrors.kodi.tv/releases/android/arm/",
             "author": "Kodi Foundation",
             "name": "Kodi",
-            "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"kodi-([^-]+)-\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"_beta|_rc\",\"invertAPKFilter\":true,\"autoApkFilterByArch\":true,\"appName\":\"Kodi\",\"appAuthor\":\"Kodi Foundation\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":true}",
-            "pinned": false,
-            "releaseDate": null,
-            "changeLog": null,
-            "overrideSource": "HTML",
-            "allowIdChange": false,
-            "altLabel": "armeabi-v7a"
+            "altLabel": "Stable (armeabi-v7a)",
+            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"kodi-([^-]+)-\",\"matchGroupToUse\":\"$1\",\"apkFilterRegEx\":\"_beta|_rc\",\"invertAPKFilter\":true}"
         },
         {
             "id": "org.xbmc.kodi",
             "url": "https://mirrors.kodi.tv/releases/android/x86/",
             "author": "Kodi Foundation",
             "name": "Kodi",
-            "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"kodi-([^-]+)-\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"_beta|_rc\",\"invertAPKFilter\":true,\"autoApkFilterByArch\":true,\"appName\":\"Kodi\",\"appAuthor\":\"Kodi Foundation\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":true}",
-            "pinned": false,
-            "releaseDate": null,
-            "changeLog": null,
-            "overrideSource": "HTML",
-            "allowIdChange": false,
-            "altLabel": "x86_64"
+            "altLabel": "Stable (x86_64)",
+            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"kodi-([^-]+)-\",\"matchGroupToUse\":\"$1\",\"apkFilterRegEx\":\"_beta|_rc\",\"invertAPKFilter\":true}"
         },
         {
             "id": "org.xbmc.kodi",
             "url": "https://mirrors.kodi.tv/releases/android/arm64-v8a/",
             "author": "Kodi Foundation",
-            "name": "Kodi (Beta)",
-            "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"kodi-([^-]+)-\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"_beta|_rc\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Kodi (Beta)\",\"appAuthor\":\"Kodi Foundation\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":true}",
-            "pinned": false,
-            "releaseDate": null,
-            "changeLog": null,
-            "overrideSource": "HTML",
-            "allowIdChange": false,
-            "altLabel": "Beta (arm64-v8a)"
+            "name": "Kodi",
+            "altLabel": "Beta (arm64-v8a)",
+            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"kodi-([^-]+)-\",\"matchGroupToUse\":\"$1\",\"apkFilterRegEx\":\"_beta|_rc\",\"invertAPKFilter\":false}"
         },
         {
             "id": "org.xbmc.kodi",
             "url": "https://mirrors.kodi.tv/releases/android/arm/",
             "author": "Kodi Foundation",
-            "name": "Kodi (Beta)",
-            "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"kodi-([^-]+)-\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"_beta|_rc\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Kodi (Beta)\",\"appAuthor\":\"Kodi Foundation\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":true}",
-            "pinned": false,
-            "releaseDate": null,
-            "changeLog": null,
-            "overrideSource": "HTML",
-            "allowIdChange": false,
-            "altLabel": "Beta (armeabi-v7a)"
+            "name": "Kodi",
+            "altLabel": "Beta (armeabi-v7a)",
+            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"kodi-([^-]+)-\",\"matchGroupToUse\":\"$1\",\"apkFilterRegEx\":\"_beta|_rc\",\"invertAPKFilter\":false}"
         },
         {
             "id": "org.xbmc.kodi",
             "url": "https://mirrors.kodi.tv/releases/android/x86/",
             "author": "Kodi Foundation",
-            "name": "Kodi (Beta)",
-            "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"kodi-([^-]+)-\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"_beta|_rc\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Kodi (Beta)\",\"appAuthor\":\"Kodi Foundation\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":true}",
-            "pinned": false,
-            "releaseDate": null,
-            "changeLog": null,
-            "overrideSource": "HTML",
-            "allowIdChange": false,
-            "altLabel": "Beta (x86_64)"
+            "name": "Kodi",
+            "altLabel": "Beta (x86_64)",
+            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"kodi-([^-]+)-\",\"matchGroupToUse\":\"$1\",\"apkFilterRegEx\":\"_beta|_rc\",\"invertAPKFilter\":false}"
+        },
+        {
+            "id": "org.xbmc.kodi",
+            "url": "https://mirrors.kodi.tv/nightlies/android/arm64-v8a/master/",
+            "author": "Kodi Foundation",
+            "name": "Kodi",
+            "altLabel": "Nightly (arm64-v8a)",
+            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"kodi-(\\\\d\\\\{8\\\\}-[0-9a-f]\\\\{8\\\\})-master\\\\-\",\"matchGroupToUse\":\"$1\",\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false}"
+        },
+        {
+            "id": "org.xbmc.kodi",
+            "url": "https://mirrors.kodi.tv/nightlies/android/arm/master/",
+            "author": "Kodi Foundation",
+            "name": "Kodi",
+            "altLabel": "Nightly (armeabi-v7a)",
+            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"kodi-(\\\\d\\\\{8\\\\}-[0-9a-f]\\\\{8\\\\})-master\\\\-\",\"matchGroupToUse\":\"$1\",\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false}"
+        },
+        {
+            "id": "org.xbmc.kodi",
+            "url": "https://mirrors.kodi.tv/nightlies/android/x86/master/",
+            "author": "Kodi Foundation",
+            "name": "Kodi",
+            "altLabel": "Nightly (x86_64)",
+            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"kodi-(\\\\d\\\\{8\\\\}-[0-9a-f]\\\\{8\\\\})-master\\\\-\",\"matchGroupToUse\":\"$1\",\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false}"
         }
     ],
-    "icon": "https://kodi.tv/icons/icon-512x512.png",
-    "description": {
-        "en": "Media center"
-    },
+    "icon": "https://kodi.tv/images/kodi-logo.svg",
     "categories": [
         "music",
         "video_player"
-    ]
+    ],
+    "description": {
+        "en": "Media center"
+    }
 }
