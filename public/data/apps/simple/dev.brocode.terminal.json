@@ -1,0 +1,17 @@
+{
+    "config": {
+        "id": "dev.brocode.terminal",
+        "url": "https://github.com/localhost-server/brocode-linux",
+        "author": "localhost-server",
+        "name": "BroCode Linux"
+    },
+    "icon": "https://raw.githubusercontent.com/localhost-server/brocode-linux/main/fastlane/metadata/android/en-US/images/icon.png",
+    "categories": [
+        "research_and_development",
+        "system",
+        "utilities"
+    ],
+    "description": {
+        "en": "Self-contained Ubuntu 24.04.5 LTS ARM64 Linux terminal for Android — standalone APK with zero root, zero-root Vulkan 1.3 GPU compute, native audio bridge, dynamic sensors/Camera2, Wi-Fi SSH tab mirroring, persistent BTab PC reconnect, and a 13-tool MCP plugin."
+    }
+}
