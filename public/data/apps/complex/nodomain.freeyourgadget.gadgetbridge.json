@@ -1,0 +1,19 @@
+{
+  "configs": [
+    {
+      "id": "nodomain.freeyourgadget.gadgetbridge",
+      "url": "https://codeberg.org/Freeyourgadget/Gadgetbridge",
+      "author": "Freeyourgadget",
+      "name": "Gadgetbridge",
+      "preferredApkIndex": 1,
+      "additionalSettings": "{\"appIdOrName\":\"nodomain.freeyourgadget.gadgetbridge\"}"
+    }
+  ],
+  "icon": "https://codeberg.org/Freeyourgadget/Gadgetbridge/raw/branch/master/app/src/main/res/drawable-hdpi/ic_launcher.png",
+  "categories": [
+    "utilities"
+  ],
+  "description": {
+    "en": "A free and cloudless replacement for your gadget vendors' closed source Android applications."
+  }
+}
