@@ -1,0 +1,27 @@
+{
+    "configs": [
+        {
+            "id": "app.getknit.knit",
+            "url": "https://github.com/getknit/knit",
+            "author": "getknit",
+            "name": "Knit",
+            "altLabel": "full",
+            "additionalSettings": "{\"apkFilterRegEx\": \"\\\\d\\\\.apk$\"}"
+        },
+        {
+            "id": "app.getknit.knit",
+            "url": "https://github.com/getknit/knit",
+            "author": "getknit",
+            "name": "Knit",
+            "altLabel": "slim (smaller, without calls, relays or translation)",
+            "additionalSettings": "{\"apkFilterRegEx\": \"slim\\\\.apk$\"}"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/getknit/knit/main/fastlane/metadata/android/en-US/images/icon.png",
+    "categories": [
+        "messaging"
+    ],
+    "description": {
+        "en": "Encrypted mesh chat over Wi-Fi Aware & Bluetooth — no internet, no servers."
+    }
+}

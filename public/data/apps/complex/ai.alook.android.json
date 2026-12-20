@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "ai.alook.android",
+            "url": "https://github.com/alookai/alook",
+            "author": "alookai",
+            "name": "Alook",
+            "additionalSettings": "{\"fallbackToOlderReleases\":true}"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/alookai/alook/main/src/web/public/icon-512.png",
+    "categories": [
+        "messaging"
+    ],
+    "description": {
+        "en": "Open-source multiplayer AI collaboration platform where people and AI agents share the same servers, channels, and DMs."
+    }
+}
