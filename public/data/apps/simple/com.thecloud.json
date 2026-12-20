@@ -1,0 +1,13 @@
+{
+    "config": {
+        "id": "com.thecloud",
+        "url": "https://github.com/ra-rear/thecloud",
+        "author": "ra-rear",
+        "name": "The Cloud"
+    },
+    "icon": "https://github.com/ra-rear.png",
+    "categories": ["file_manager", "synchronisation", "image_viewer_and_gallery"],
+    "description": {
+        "en": "Browse your Google Photos and Telegram storage in one app, and back up photos and files privately."
+    }
+}
