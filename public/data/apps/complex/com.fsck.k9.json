@@ -8,7 +8,7 @@
             "additionalSettings": "{\"filterReleaseTitlesByRegEx\":\"K-9\"}"
         }
     ],
-    "icon": "https://raw.githubusercontent.com/thunderbird/thunderbird-android/6b54e8b65bbaaa4f1f4eb39429251e11040c4120/images/K-9_Mail.svg",
+    "icon": "https://raw.githubusercontent.com/thunderbird/thunderbird-android/6391766aa76aa0c735e3a4e1f91b4856d1c0e9e8/images/K-9_Mail.svg",
     "categories": [
         "email_clients"
     ],

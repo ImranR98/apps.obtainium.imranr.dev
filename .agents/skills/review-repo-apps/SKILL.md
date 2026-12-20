@@ -1,14 +1,14 @@
 ---
 name: review-repo-apps
-description: Use ONLY for the ImranR98/apps.obtainium.imranr.dev repo when asked to audit the app configs already on main — check existing apps for validity, folder placement, dead or misleading links, source recency (12-month rule), source popularity (<35 stars) and project age (<4 months), duplicates, or morally questionable content (gambling/adult/drugs), and optionally fix them on a branch. Uses the shared collect.mjs facts and criteria.
+description: Use ONLY for the ImranR98/apps.obtainium.imranr.dev repo when asked to audit the app configs already on main — check existing apps for validity, folder placement, dead or misleading links, source recency (12-month rule), source popularity (<100 stars) and project age (<8 months), duplicates, or morally questionable content (gambling/adult/drugs), and optionally fix them on a branch. Uses the shared collect.mjs facts and criteria.
 ---
 
 # Review existing repo apps
 
 Audits the app configs already committed under `public/data/apps/` using the same standards as the
 PR review: validity (schema, filename/id, simple/complex folder, categories, settings, links),
-recency (12-month source activity rule), source popularity (≥35 stars where counted), project age
-(≥4 months where dated), duplicates, and moral concerns. Reports first; only makes changes on a
+recency (12-month source activity rule), source popularity (≥100 stars where counted), project age
+(≥8 months where dated), duplicates, and moral concerns. Reports first; only makes changes on a
 branch after explicit consent.
 
 The collector and criteria are shared with the PR skill:
@@ -56,7 +56,7 @@ Priority order:
    judgment (examples are illustrative, not exhaustive).
 5. Sources that are not official (forks without renamed package/display name, aggregator or
    reupload sites).
-6. Popularity/age: `stars<35` or `created` newer than 4 months (only where the forge exposes the
+6. Popularity/age: `stars<100` or `created` newer than 8 months (only where the forge exposes the
    data). Report the full list first; removal requires explicit maintainer consent (a batch approval
    is acceptable), and low-star/too-new is not a simple fix. For apps rejected on these grounds,
    check the source README for an explicit Obtainium installation mention and call those apps out in
