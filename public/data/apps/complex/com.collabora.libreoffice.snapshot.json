@@ -6,7 +6,7 @@
             "author": "Collabora Productivity",
             "name": "Collabora Office Snapshot",
             "altLabel": "universal (recommended)",
-            "additionalSettings": "{\"skipSort\":true,\"reverseSort\":true,\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"collabora-office-mobile-([^-]+)-(\\\\d+)-(release|snapshot)-(universal|arm(64-v8a|eabi-v7a)|x86(_64)?)-(\\\\d\\\\{4\\\\}(\\\\-\\\\d\\\\{2\\\\})\\\\{2\\\\})\\\\.apk$\",\"matchGroupToUse\":\"$1-$2_$7\",\"apkFilterRegEx\":\"(release|snapshot)-universal-(\\\\d\\\\{4\\\\}(\\\\-\\\\d\\\\{2\\\\})\\\\{2\\\\})\\\\.apk$\"}"
+            "additionalSettings": "{\"skipSort\":true,\"reverseSort\":true,\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"collabora-office-mobile-([^-]+)-(\\\\d+)-(release|snapshot)-(universal|arm(64-v8a|eabi-v7a)|x86(_64)?)-(\\\\d{4}(\\\\-\\\\d{2}){2})\\\\.apk$\",\"matchGroupToUse\":\"$1-$2_$7\",\"apkFilterRegEx\":\"(release|snapshot)-universal-(\\\\d{4}(\\\\-\\\\d{2}){2})\\\\.apk$\"}"
         },
         {
             "id": "com.collabora.libreoffice.snapshot",
@@ -14,7 +14,7 @@
             "author": "Collabora Productivity",
             "name": "Collabora Office Snapshot",
             "altLabel": "arm64-v8a",
-            "additionalSettings": "{\"skipSort\":true,\"reverseSort\":true,\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"collabora-office-mobile-([^-]+)-(\\\\d+)-(release|snapshot)-(universal|arm(64-v8a|eabi-v7a)|x86(_64)?)-(\\\\d\\\\{4\\\\}(\\\\-\\\\d\\\\{2\\\\})\\\\{2\\\\})\\\\.apk$\",\"matchGroupToUse\":\"$1-$2_$7\",\"apkFilterRegEx\":\"(release|snapshot)-arm64-v8a-(\\\\d\\\\{4\\\\}(\\\\-\\\\d\\\\{2\\\\})\\\\{2\\\\})\\\\.apk$\"}"
+            "additionalSettings": "{\"skipSort\":true,\"reverseSort\":true,\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"collabora-office-mobile-([^-]+)-(\\\\d+)-(release|snapshot)-(universal|arm(64-v8a|eabi-v7a)|x86(_64)?)-(\\\\d{4}(\\\\-\\\\d{2}){2})\\\\.apk$\",\"matchGroupToUse\":\"$1-$2_$7\",\"apkFilterRegEx\":\"(release|snapshot)-arm64-v8a-(\\\\d{4}(\\\\-\\\\d{2}){2})\\\\.apk$\"}"
         },
         {
             "id": "com.collabora.libreoffice.snapshot",
@@ -22,7 +22,7 @@
             "author": "Collabora Productivity",
             "name": "Collabora Office Snapshot",
             "altLabel": "armeabi-v7a",
-            "additionalSettings": "{\"skipSort\":true,\"reverseSort\":true,\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"collabora-office-mobile-([^-]+)-(\\\\d+)-(release|snapshot)-(universal|arm(64-v8a|eabi-v7a)|x86(_64)?)-(\\\\d\\\\{4\\\\}(\\\\-\\\\d\\\\{2\\\\})\\\\{2\\\\})\\\\.apk$\",\"matchGroupToUse\":\"$1-$2_$7\",\"apkFilterRegEx\":\"(release|snapshot)-armeabi-v7a-(\\\\d\\\\{4\\\\}(\\\\-\\\\d\\\\{2\\\\})\\\\{2\\\\})\\\\.apk$\"}"
+            "additionalSettings": "{\"skipSort\":true,\"reverseSort\":true,\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"collabora-office-mobile-([^-]+)-(\\\\d+)-(release|snapshot)-(universal|arm(64-v8a|eabi-v7a)|x86(_64)?)-(\\\\d{4}(\\\\-\\\\d{2}){2})\\\\.apk$\",\"matchGroupToUse\":\"$1-$2_$7\",\"apkFilterRegEx\":\"(release|snapshot)-armeabi-v7a-(\\\\d{4}(\\\\-\\\\d{2}){2})\\\\.apk$\"}"
         },
         {
             "id": "com.collabora.libreoffice.snapshot",
@@ -30,7 +30,7 @@
             "author": "Collabora Productivity",
             "name": "Collabora Office Snapshot",
             "altLabel": "x86_64",
-            "additionalSettings": "{\"skipSort\":true,\"reverseSort\":true,\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"collabora-office-mobile-([^-]+)-(\\\\d+)-(release|snapshot)-(universal|arm(64-v8a|eabi-v7a)|x86(_64)?)-(\\\\d\\\\{4\\\\}(\\\\-\\\\d\\\\{2\\\\})\\\\{2\\\\})\\\\.apk$\",\"matchGroupToUse\":\"$1-$2_$7\",\"apkFilterRegEx\":\"(release|snapshot)-x86_64-(\\\\d\\\\{4\\\\}(\\\\-\\\\d\\\\{2\\\\})\\\\{2\\\\})\\\\.apk$\"}"
+            "additionalSettings": "{\"skipSort\":true,\"reverseSort\":true,\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"collabora-office-mobile-([^-]+)-(\\\\d+)-(release|snapshot)-(universal|arm(64-v8a|eabi-v7a)|x86(_64)?)-(\\\\d{4}(\\\\-\\\\d{2}){2})\\\\.apk$\",\"matchGroupToUse\":\"$1-$2_$7\",\"apkFilterRegEx\":\"(release|snapshot)-x86_64-(\\\\d{4}(\\\\-\\\\d{2}){2})\\\\.apk$\"}"
         },
         {
             "id": "com.collabora.libreoffice.snapshot",
@@ -38,7 +38,7 @@
             "author": "Collabora Productivity",
             "name": "Collabora Office Snapshot",
             "altLabel": "x86",
-            "additionalSettings": "{\"skipSort\":true,\"reverseSort\":true,\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"collabora-office-mobile-([^-]+)-(\\\\d+)-(release|snapshot)-(universal|arm(64-v8a|eabi-v7a)|x86(_64)?)-(\\\\d\\\\{4\\\\}(\\\\-\\\\d\\\\{2\\\\})\\\\{2\\\\})\\\\.apk$\",\"matchGroupToUse\":\"$1-$2_$7\",\"apkFilterRegEx\":\"(release|snapshot)-x86-(\\\\d\\\\{4\\\\}(\\\\-\\\\d\\\\{2\\\\})\\\\{2\\\\})\\\\.apk$\"}"
+            "additionalSettings": "{\"skipSort\":true,\"reverseSort\":true,\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"collabora-office-mobile-([^-]+)-(\\\\d+)-(release|snapshot)-(universal|arm(64-v8a|eabi-v7a)|x86(_64)?)-(\\\\d{4}(\\\\-\\\\d{2}){2})\\\\.apk$\",\"matchGroupToUse\":\"$1-$2_$7\",\"apkFilterRegEx\":\"(release|snapshot)-x86-(\\\\d{4}(\\\\-\\\\d{2}){2})\\\\.apk$\"}"
         }
     ],
     "icon": "https://pkgs.collaboraoffice.com/downloads/Collabora-Office-Android-Snapshot/favicon-snapshot.svg",

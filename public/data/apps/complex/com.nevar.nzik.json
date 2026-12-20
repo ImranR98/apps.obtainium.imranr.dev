@@ -6,7 +6,7 @@
             "author": "N-Zik-Group",
             "name": "N-Zik",
             "altLabel": "Release64 (arm64-v8a + x86_64)",
-            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^v\\\\d+\\\\.\\\\d+\\\\.\\\\d+\\\\-\\\\d\\\\{8\\\\}\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-release64\\\\.apk$\"}"
+            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^v\\\\d+\\\\.\\\\d+\\\\.\\\\d+\\\\-\\\\d{8}\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-release64\\\\.apk$\"}"
         },
         {
             "id": "com.nevar.nzik",
@@ -14,7 +14,7 @@
             "author": "N-Zik-Group",
             "name": "N-Zik",
             "altLabel": "Release32 (armeabi-v7a + x86)",
-            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^v\\\\d+\\\\.\\\\d+\\\\.\\\\d+\\\\-\\\\d\\\\{8\\\\}\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-release32\\\\.apk$\"}"
+            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^v\\\\d+\\\\.\\\\d+\\\\.\\\\d+\\\\-\\\\d{8}\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-release32\\\\.apk$\"}"
         },
         {
             "id": "com.nevar.nzik",
@@ -22,7 +22,7 @@
             "author": "N-Zik-Group",
             "name": "N-Zik",
             "altLabel": "Minified64 (arm64-v8a + x86_64)",
-            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^v\\\\d+\\\\.\\\\d+\\\\.\\\\d+\\\\-\\\\d\\\\{8\\\\}\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-minified64\\\\.apk$\"}"
+            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^v\\\\d+\\\\.\\\\d+\\\\.\\\\d+\\\\-\\\\d{8}\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-minified64\\\\.apk$\"}"
         },
         {
             "id": "com.nevar.nzik",
@@ -30,7 +30,7 @@
             "author": "N-Zik-Group",
             "name": "N-Zik",
             "altLabel": "Minified32 (armeabi-v7a + x86)",
-            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^v\\\\d+\\\\.\\\\d+\\\\.\\\\d+\\\\-\\\\d\\\\{8\\\\}\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-minified32\\\\.apk$\"}"
+            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^v\\\\d+\\\\.\\\\d+\\\\.\\\\d+\\\\-\\\\d{8}\",\"versionDetection\":true,\"apkFilterRegEx\":\"^N-Zik-minified32\\\\.apk$\"}"
         },
         {
             "id": "com.nevar.nzik",
