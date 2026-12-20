@@ -1,0 +1,27 @@
+{
+  "configs": [
+    {
+      "id": "com.nevar.nzik.dev",
+      "url": "https://github.com/N-Zik-Group/N-Zik",
+      "author": "N-Zik-Group",
+      "name": "N-Zik (Dev64)",
+      "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"-dev\",\"versionDetection\":true,\"apkFilterRegEx\":\"N-Zik-dev64\\\\.apk\"}",
+      "altLabel": "dev64"
+    },
+    {
+      "id": "com.nevar.nzik.dev",
+      "url": "https://github.com/N-Zik-Group/N-Zik",
+      "author": "N-Zik-Group",
+      "name": "N-Zik (Dev32)",
+      "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"-dev\",\"versionDetection\":true,\"apkFilterRegEx\":\"N-Zik-dev32\\\\.apk\"}",
+      "altLabel": "dev32"
+    }
+  ],
+  "icon": "https://raw.githubusercontent.com/N-Zik-Group/N-Zik/main/assets/design/N-Zik%202027/app.png",
+  "categories": [
+    "music"
+  ],
+  "description": {
+    "en": "N-Zik is a multilingual YouTube Music client built with performance improvements, UI/UX refinement, and new features."
+  }
+}
