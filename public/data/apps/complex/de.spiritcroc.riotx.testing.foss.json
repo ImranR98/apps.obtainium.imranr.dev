@@ -1,0 +1,22 @@
+{
+    "configs": [
+        {
+            "id": "de.spiritcroc.riotx.testing.foss",
+            "url": "https://s2.spiritcroc.de/testing/fdroid/repo?appId=de.spiritcroc.riotx.testing.foss",
+            "author": "SpiritCroc's test builds",
+            "name": "SchildiChat.Beta[f]",
+            "preferredApkIndex": 0,
+            "overrideSource": "FDroidRepo",
+            "altLabel": "FOSS-Push Beta (SpiritCroc)",
+            "additionalSettings": "{\"appIdOrName\":\"de.spiritcroc.riotx.testing.foss\"}"
+        }
+    ],
+    "icon": "https://schildi.chat/img/SchildiChat.svg",
+    "categories": [
+        "community_clients"
+    ],
+    "description": {
+        "de": "OpenSource-Matrix Client. Zu den Unterschieden siehe https://schildi.chat/android/",
+        "en": "OpenSource-Matrix Client. For the differences, see https://schildi.chat/android/"
+    }
+}

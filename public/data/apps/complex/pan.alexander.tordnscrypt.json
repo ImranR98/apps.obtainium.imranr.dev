@@ -1,0 +1,37 @@
+{
+    "configs": [
+        {
+            "id": "pan.alexander.tordnscrypt",
+            "url": "https://github.com/Gedsh/InviZible",
+            "author": "Oleksandr Garmatin",
+            "name": "InviZible Beta",
+            "altLabel": "armeabi-v7a",
+            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Beta\",\"apkFilterRegEx\":\"\\\\d\\\\.apk$\"}"
+        },
+        {
+            "id": "pan.alexander.tordnscrypt",
+            "url": "https://github.com/Gedsh/InviZible",
+            "author": "Oleksandr Garmatin",
+            "name": "InviZible Beta",
+            "altLabel": "arm64-v8a",
+            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Beta\",\"apkFilterRegEx\":\"\\\\d_arm64\\\\.apk$\"}"
+        },
+        {
+            "id": "pan.alexander.tordnscrypt",
+            "url": "https://github.com/Gedsh/InviZible",
+            "author": "Oleksandr Garmatin",
+            "name": "InviZible Beta",
+            "altLabel": "x86_64",
+            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Beta\",\"apkFilterRegEx\":\"\\\\d_x86_64\\\\.apk$\"}"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/Gedsh/InviZible/8f8f0e9a4aa760a0445d758a45ddb722b2319ee7/tordnscrypt/src/beta/ic_launcher-playstore.png",
+    "categories": [
+        "firewall",
+        "privacy_and_anonymity",
+        "vpn"
+    ],
+    "description": {
+        "en": "Combine the strengths of Tor, DNSCrypt, and I2P, for security and anonymity"
+    }
+}

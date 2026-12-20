@@ -1,0 +1,19 @@
+{
+    "configs": [
+        {
+            "id": "website.leifs.delta.nightly",
+            "url": "https://github.com/Delta-Icons/android",
+            "author": "Delta Icons",
+            "name": "Delta Nightly",
+            "additionalSettings": "{\"includePrereleases\":true,\"filterReleaseTitlesByRegEx\":\"^Delta Nightly(?: #[0-9]+)?$\",\"fallbackToOlderReleases\":true,\"apkFilterRegEx\":\"^delta-nightly-[0-9]+\\\\.apk$\",\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"appName\":\"Delta Nightly\",\"appAuthor\":\"Delta Icons\"}"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/Delta-Icons/android/b2d5989d8a03d732d403fdc175c1ac3a2a8edcab/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "categories": [
+        "icon_packs",
+        "wallpapers"
+    ],
+    "description": {
+        "en": "Minimalistic pastel icons"
+    }
+}

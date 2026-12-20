@@ -3,37 +3,21 @@
         {
             "id": "website.leifs.delta",
             "url": "https://github.com/Delta-Icons/android",
-            "author": "Delta-Icons",
-            "name": "Delta ",
-            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"v\\\\d+.\\\\d+.\\\\d+\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"delta-v\\\\d+.\\\\d+.\\\\d+.apk\"}",
-            "altLabel": "release"
+            "author": "Delta Icons",
+            "name": "Delta GPlay",
+            "altLabel": "release",
+            "additionalSettings": "{\"apkFilterRegEx\":\"delta-gplay-v[0-9]+\\\\.[0-9]+\\\\.[0-9]+\\\\.apk\",\"appName\":\"Delta\",\"appAuthor\":\"Delta Icons\",\"about\":\"Google Play Flavor\",\"filterReleaseTitlesByRegEx\":\"^v[0-9]+\\\\.[0-9]+\\\\.[0-9]+$\",\"fallbackToOlderReleases\":true}"
         },
         {
             "id": "website.leifs.delta",
             "url": "https://github.com/Delta-Icons/android",
-            "author": "Delta-Icons",
-            "name": "Delta",
-            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"v\\\\d+.\\\\d+.\\\\d+-beta.\\\\d+\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"delta-v\\\\d+.\\\\d+.\\\\d+-beta.\\\\d+.apk\"}",
-            "altLabel": "beta"
-        },
-        {
-            "id": "website.leifs.delta.foss",
-            "url": "https://github.com/Delta-Icons/android",
-            "author": "Delta-Icons",
-            "name": "Delta (foss)",
-            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"v\\\\d+.\\\\d+.\\\\d+\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"delta-v\\\\d+.\\\\d+.\\\\d+-foss.apk\"}",
-            "altLabel": "foss release"
-        },
-        {
-            "id": "website.leifs.delta.foss",
-            "url": "https://github.com/Delta-Icons/android",
-            "author": "Delta-Icons",
-            "name": "Delta (foss)",
-            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"v\\\\d+.\\\\d+.\\\\d+-beta.\\\\d+\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"delta-v\\\\d+.\\\\d+.\\\\d+-beta.\\\\d+-foss.apk\"}",
-            "altLabel": "foss beta"
+            "author": "Delta Icons",
+            "name": "Delta GPlay",
+            "altLabel": "beta",
+            "additionalSettings": "{\"includePrereleases\":true,\"apkFilterRegEx\":\"delta-gplay-v[0-9]+\\\\.[0-9]+\\\\.[0-9]+-beta\\\\.[0-9]+\\\\.apk\",\"appName\":\"Delta (GPLAY) β\",\"appAuthor\":\"Delta Icons\",\"about\":\"Google Play Flavor (Beta)\",\"filterReleaseTitlesByRegEx\":\"^v[0-9]+\\\\.[0-9]+\\\\.[0-9]+-beta\\\\.[0-9]+$\",\"fallbackToOlderReleases\":true}"
         }
     ],
-    "icon": "https://raw.githubusercontent.com/Delta-Icons/android/refs/heads/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "icon": "https://raw.githubusercontent.com/Delta-Icons/android/b2d5989d8a03d732d403fdc175c1ac3a2a8edcab/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     "categories": [
         "icon_packs",
         "wallpapers"

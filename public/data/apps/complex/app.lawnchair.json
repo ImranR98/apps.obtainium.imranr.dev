@@ -5,11 +5,11 @@
             "url": "https://github.com/LawnchairLauncher/lawnchair",
             "author": "Lawnchair Launcher",
             "name": "Lawnchair",
-            "additionalSettings": "{\"includePrereleases\":true,\"filterReleaseTitlesByRegEx\":\"(Alpha|Beta)\"}"
+            "additionalSettings": "{\"includePrereleases\":true,\"filterReleaseTitlesByRegEx\":\"(Alpha|Beta)\",\"releaseDateAsVersion\":false}"
         }
     ],
-    "icon": "https://lawnchair.app/images/lawnchair.png",
     "apkVerificationLocation": "https://docs.lawnchair.app/getting-started/install-and-setup/verify#github-version",
+    "icon": "https://lawnchair.app/images/lawnchair.png",
     "categories": [
         "launcher_and_desktop"
     ],

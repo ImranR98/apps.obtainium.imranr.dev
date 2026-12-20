@@ -3,11 +3,21 @@
         {
             "id": "com.topjohnwu.magisk",
             "url": "https://github.com/topjohnwu/Magisk",
-            "author": "topjohnwu",
+            "author": "John Wu",
             "name": "Magisk",
-            "additionalSettings": "{\"apkFilterRegEx\": \"Magisk-v[0-9.]+\\\\.apk$\"}"
+            "altLabel": "Standard",
+            "additionalSettings": "{\"apkFilterRegEx\":\"Magisk-v[0-9.]+\\\\.apk$\"}"
+        },
+        {
+            "id": "com.topjohnwu.magisk",
+            "url": "https://github.com/topjohnwu/Magisk",
+            "author": "John Wu",
+            "name": "Magisk",
+            "altLabel": "Debug",
+            "additionalSettings": "{\"apkFilterRegEx\":\"app-debug\\\\.apk$\"}"
         }
     ],
+    "icon": "https://apt.izzysoft.de/fdroid/repo/com.topjohnwu.magisk/en-US/icon.png",
     "categories": [
         "system"
     ],
