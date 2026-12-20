@@ -37,7 +37,7 @@
       "url": "https://github.com/N-Zik-Group/N-Zik",
       "author": "N-Zik-Group",
       "name": "N-Zik (Beta64)",
-      "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"-beta\",\"versionDetection\":true,\"apkFilterRegEx\":\"N-Zik-beta64\\\\.apk\"}",
+      "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"-beta\",\"versionDetection\":true,\"apkFilterRegEx\":\"N-Zik-beta(64)?\\\\.apk\"}",
       "altLabel": "beta64"
     },
     {
