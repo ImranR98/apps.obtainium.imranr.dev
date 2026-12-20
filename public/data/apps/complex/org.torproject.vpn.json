@@ -2,17 +2,43 @@
     "configs": [
         {
             "id": "org.torproject.vpn",
-            "url": "https://dist.torproject.org/torvpn",
-            "author": "www.torproject.org",
-            "additionalSettings": "{\"intermediateLink\":[{\"customLinkFilterRegex\":\"[0-9.]+(Beta|Stable)?\\\\/$\",\"autoLinkFilterByArch\":false,\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false}],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"partialAPKHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"tor-vpn-android-aarch64-.*\\\\.apk$\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Tor VPN\",\"appAuthor\":\"www.torproject.org\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Official Tor VPN (Beta)\",\"refreshBeforeDownload\":false}",
-            "name": "Tor VPN"
+            "url": "https://dist.torproject.org/torvpn/",
+            "author": "Tor Project Inc.",
+            "name": "Tor VPN",
+            "altLabel": "aarch64",
+            "additionalSettings": "{\"intermediateLink\":[{\"customLinkFilterRegex\":\"[0-9.]+(Beta|Stable)?\\\\/$\"}],\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"-([^-]+(?=\\\\.apk$))\",\"matchGroupToUse\":\"$1\",\"apkFilterRegEx\":\"tor-vpn-android-aarch64-.*\\\\.apk$\"}"
+        },
+        {
+            "id": "org.torproject.vpn",
+            "url": "https://dist.torproject.org/torvpn/",
+            "author": "Tor Project Inc.",
+            "name": "Tor VPN",
+            "altLabel": "armv7",
+            "additionalSettings": "{\"intermediateLink\":[{\"customLinkFilterRegex\":\"[0-9.]+(Beta|Stable)?\\\\/$\"}],\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"-([^-]+(?=\\\\.apk$))\",\"matchGroupToUse\":\"$1\",\"apkFilterRegEx\":\"tor-vpn-android-armv7-.*\\\\.apk$\"}"
+        },
+        {
+            "id": "org.torproject.vpn",
+            "url": "https://dist.torproject.org/torvpn/",
+            "author": "Tor Project Inc.",
+            "name": "Tor VPN",
+            "altLabel": "multiarch",
+            "additionalSettings": "{\"intermediateLink\":[{\"customLinkFilterRegex\":\"[0-9.]+(Beta|Stable)?\\\\/$\"}],\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"-([^-]+(?=\\\\.apk$))\",\"matchGroupToUse\":\"$1\",\"apkFilterRegEx\":\"tor-vpn-android-multiarch-.*\\\\.apk$\"}"
+        },
+        {
+            "id": "org.torproject.vpn",
+            "url": "https://dist.torproject.org/torvpn/",
+            "author": "Tor Project Inc.",
+            "name": "Tor VPN",
+            "altLabel": "x86_64",
+            "additionalSettings": "{\"intermediateLink\":[{\"customLinkFilterRegex\":\"[0-9.]+(Beta|Stable)?\\\\/$\"}],\"defaultPseudoVersioningMethod\":\"ETag\",\"versionExtractionRegEx\":\"-([^-]+(?=\\\\.apk$))\",\"matchGroupToUse\":\"$1\",\"apkFilterRegEx\":\"tor-vpn-android-x86_64-.*\\\\.apk$\"}"
         }
     ],
-    "icon": "https://play-lh.googleusercontent.com/TFtHOLJSQnh483ahz8Q1mB202TnBD6Q9x9cYOnpcMP3OiI9J9qgU3YfZrS2JBFszpd2tBfhIVSLCInBVatf3AQ=s512",
+    "icon": "https://f-droid.org/repo/org.torproject.vpn/en-US/icon.png",
     "categories": [
+        "privacy_and_anonymity",
         "vpn"
     ],
     "description": {
-        "en": "Official Tor VPN app (Beta)"
+        "en": "Tor VPN Beta puts control back in your hands when others try to cut you off from the world. This early-access release is for users who want to help shape the future of mobile privacy and can do safely."
     }
 }

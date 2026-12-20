@@ -1,0 +1,15 @@
+{
+    "categories": [
+        "community_clients"
+    ],
+    "description": {
+        "en": "Native Reddit client in Kotlin and Jetpack Compose, with an on-device For You feed and website sign-in (no API key)"
+    },
+    "icon": "https://raw.githubusercontent.com/bennybar/LuliReddit/main/swift/Ilay/Assets.xcassets/AppIcon.appiconset/icon_light.png",
+    "config": {
+        "id": "com.bennybar.luli_for_reddit",
+        "url": "https://github.com/bennybar/LuliReddit",
+        "author": "bennybar",
+        "name": "Ilay for Reddit"
+    }
+}
