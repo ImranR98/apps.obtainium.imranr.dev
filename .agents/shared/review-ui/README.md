@@ -31,13 +31,13 @@ options mirror the shared server (`--prs`, `--reviews`, `--state`, `--decisions`
 The shared UI's full bundle/reviews schema and ratings rubric are documented in
 `<shared-ui>/README.md` in the sparse checkout. Use PR mode categories:
 
-- `ready` — passes all hard gates and has no near-threshold/weak-traction callout
-- `case-by-case` — passes hard gates (or is exempt) but is near star/age thresholds or
+- `ready` · passes all hard gates and has no near-threshold/weak-traction callout
+- `case-by-case` · passes hard gates (or is exempt) but is near star/age thresholds or
   shows weak popularity/maintenance signals; **call out the specific signals** for an
   individual decision. Never buries these in `ready`.
-- `fixable` — only fixes from the skill's fix catalog remain
-- `needs-review` — duplicates, moral flags, forks/judgment calls, or non-config changes
-- `not-ready` — fails hard criteria or needs author changes before merge
+- `fixable` · only fixes from the skill's fix catalog remain
+- `needs-review` · duplicates, moral flags, forks/judgment calls, or non-config changes
+- `not-ready` · fails hard criteria or needs author changes before merge
 
 Useful review fields: `category`, `status`, `statusLabel`, `summary`, `opinion`,
 `recommendation`, `recommendedAction`, `quotes`, `checks`, `concerns`, `overlaps`,
