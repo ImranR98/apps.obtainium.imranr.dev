@@ -6,7 +6,7 @@
             "author": "Dhilip MPMS",
             "name": "NovaDial",
             "altLabel": "F-Droid Build",
-            "additionalSettings": "{\"apkFilterRegEx\":\"^NovaDial-v(\\\\d+.+)\\\\.apk$\"}"
+            "additionalSettings": "{\"apkFilterRegEx\":\"NovaDial-v\\\\d+(?:\\\\.\\\\d+)*\\\\.apk$\"}"
         },
         {
             "id": "com.novadial.phone",
@@ -14,7 +14,7 @@
             "author": "Dhilip MPMS",
             "name": "NovaDial",
             "altLabel": "GitHub Build (bundled with scrcpy-server binary)",
-            "additionalSettings": "{\"apkFilterRegEx\":\"^NovaDial-v(\\\\d+.+)-Bundled\\\\.apk$\"}"
+            "additionalSettings": "{\"apkFilterRegEx\":\"NovaDial-v(\\\\d+.+)-Bundled\\\\.apk$\"}"
         }
     ],
     "icon": "https://f-droid.org/repo/com.novadial.phone/en-US/icon.png",
