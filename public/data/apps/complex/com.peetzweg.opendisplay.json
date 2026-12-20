@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.peetzweg.opendisplay",
+            "url": "https://github.com/peetzweg/opendisplay",
+            "author": "peetzweg",
+            "name": "OpenDisplay",
+            "additionalSettings": "{\"apkFilterRegEx\":\"OpenDisplay-Android\\\\.apk$\"}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "utilities"
+    ],
+    "description": {
+        "en": "Use an Android phone or tablet as an extra display for a Mac, Windows or Linux computer running OpenDisplay."
+    }
+}

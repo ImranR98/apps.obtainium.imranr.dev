@@ -111,13 +111,14 @@ Two further gates apply to every app's official source where the host exposes th
 purpose is to limit repo bloat: unknown, brand-new and low-traction projects are the most likely to
 be abandoned and to leave behind broken configs.
 
-- **Popularity**: the source repo needs **at least 35 stars/favorites** on the forge — GitHub
+- **Popularity**: the source repo needs **at least 100 stars/favorites** on the forge — GitHub
   `stars`, GitLab `star_count`, Codeberg/Forgejo/Gitea `stars_count`. Sources with no star concept
-  (plain websites, SourceForge projects, F-Droid listings, `DirectAPKLink`) are exempt. Judge the
-  actual source repo, not a mirror; a mirror's star count only counts when it is the config's source.
-- **Age**: the source project must be **at least 4 months old** (`createdAt` from the forge). Do not
-  add brand-new projects; a submission can be revisited once the project is older than 4 months.
-  Platforms that do not expose a creation date are exempt.
+  (plain websites, SourceForge projects, F-Droid listings, `DirectAPKLink`) are exempt only when no
+  real upstream repo exists. Judge the actual source repo, not a mirror; a mirror's star count only
+  counts when it is the config's source.
+- **Age**: the source project must be **at least 8 months old** (`createdAt` from the forge). Do not
+  add brand-new projects; a submission can be revisited once the project is older than 8 months.
+  Platforms that do not expose a creation date are exempt only when no real upstream repo exists.
 - Collector facts: `checks.sources[].stars` and `checks.sources[].createdAt` are filled for GitHub,
   GitLab, Codeberg and self-hosted Forgejo/Gitea instances that answer the API. `platform: "other"`
   (or a source `error`) means no data — say so rather than guessing (some instances block
@@ -132,6 +133,35 @@ be abandoned and to leave behind broken configs.
   gates, but the maintainer may weigh it.
 - A low-star or too-new source is **not** a simple fix (see the fix catalog): the contributor must
   supply a better source or wait.
+
+### Real upstream sources vs gate-exempt wrappers
+
+Where a real upstream source repository exists (for example linked from an F-Droid listing, a
+download page, the app website, or the README), track it down and apply the star, age and activity
+gates to that repository instead of to a gate-exempt wrapper. Do not use an F-Droid listing, plain
+website, `DirectAPKLink`, or similar wrapper to bypass gates when the actual source is identifiable
+and fails them (e.g. an app whose F-Droid page points to a GitHub repo with too few stars or too
+little history). If the real source fails the gates, the app is not ready; exemptions apply only
+when no forge source can be identified.
+
+### Near-threshold and weak-traction callouts (case-by-case review)
+
+Passing the hard gates is necessary, not sufficient. Even when a source clears the 100-star and
+8-month minimums (or is exempt from them), **call the app out for case-by-case review** instead of
+listing it as ready when its signals are marginal or thin-for-example:
+
+- stars/favorites under **300** (roughly 3× the 100 minimum);
+- project created less than **12 months ago** (within 4 months of the 8-month minimum);
+- last commit or release older than **9 months** (within 3 months of the 12-month cutoff), or an
+  otherwise active repo whose releases are >12 months stale without in-place asset updates;
+- weak maintenance/popularity evidence: very few releases or a single maintainer with little
+  activity, no issues/reviews/community footprint, or a source with no forge stats (F-Droid,
+  plain website, standalone/closed-source) whose linked upstream repo or independent coverage
+  looks similarly small or brand-new.
+
+These thresholds are guides, not automatic failures. In the report/UI, state the concrete weak
+signals and let the maintainer decide individually; do **not** bury near-threshold apps in the
+ready bucket.
 
 ### Sources without reliable popularity data (closed-source apps, standalone websites, suspicious stars)
 
@@ -199,14 +229,18 @@ Simple fixes (apply on a PR branch, or on a working branch for the repo audit):
 - Duplicate `altLabel` → make labels distinct
 
 Not simple: missing required fields, invalid package id, dead/banned/shortened URLs, wrong app
-identity, inactive/archived source, missing release assets, low-star (<35) or too-new (<4 months)
+identity, inactive/archived source, missing release assets, low-star (<100) or too-new (<8 months)
 source, duplicates, merge conflicts, regex redesign, moral flags, an app that cannot be sourced
 officially.
 
 ## Report buckets
 
-- **Ready / healthy** — no errors, no major warnings, source active, popular enough (≥35 stars where
-  counted) and old enough (≥4 months where dated), no duplicates or moral flags
+- **Ready / healthy** — no errors, no major warnings, source active, popular enough (≥100 stars where
+  counted) and old enough (≥8 months where dated), no near-threshold/weak-traction callout, no
+  duplicates or moral flags
+- **Case-by-case review** — passes hard gates (or is gate-exempt) but is close to the star/age
+  thresholds or looks weakly popular/maintained; list the concrete weak signals for individual
+  maintainer review
 - **Fixable** — only issues from the fix catalog remain
 - **Needs review** — forks, mirrors, duplicate groups, missing APK assets, pinned release URLs,
   moral flags, anything needing judgment

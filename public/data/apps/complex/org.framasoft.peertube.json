@@ -2,10 +2,10 @@
     "configs": [
         {
             "id": "org.framasoft.peertube",
-            "url": "https://asso.framasoft.org/dolo/h/peertube-apk-latest",
-            "author": "asso.framasoft.org",
+            "url": "https://framagit.org/framasoft/peertube/mobile-application",
+            "author": "Framasoft",
             "name": "PeerTube",
-            "overrideSource": "DirectAPKLink"
+            "overrideSource": "GitLab"
         }
     ],
     "icon": "https://f-droid.org/repo/org.framasoft.peertube/en-US/icon.png",

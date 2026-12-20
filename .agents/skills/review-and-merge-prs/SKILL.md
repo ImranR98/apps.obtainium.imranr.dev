@@ -1,6 +1,6 @@
 ---
 name: review-and-merge-prs
-description: Use ONLY for the ImranR98/apps.obtainium.imranr.dev repo when asked to review open PRs, decide which are merge-ready, fix simple issues in app configs, or merge approved PRs. Collects PR facts with collect.mjs and applies the shared criteria (schema, simple/complex folder, categories, icons, settings, links, duplicates, source recency, source popularity (≥35 stars where counted), project age (≥4 months where dated), moral flags), then merges approved PRs one at a time only after explicit consent.
+description: Use ONLY for the ImranR98/apps.obtainium.imranr.dev repo when asked to review open PRs, decide which are merge-ready, fix simple issues in app configs, or merge approved PRs. Collects PR facts with collect.mjs and applies the shared criteria (schema, simple/complex folder, categories, icons, settings, links, duplicates, source recency, source popularity (≥100 stars where counted), project age (≥8 months where dated), near-threshold/weak-traction callouts, moral flags), presents the review in the shared interactive review UI, then merges approved PRs one at a time only after explicit final submit.
 ---
 
 # Review and merge open PRs
@@ -27,21 +27,29 @@ A PR is merge-ready only if all of the following hold:
   judge each on whether it could be abandoned for 12+ months and remain useful/relevant (see
   `reference/criteria.md`; examples are illustrative, not exhaustive). Banking/social/downloader/
   online-dependent apps do not qualify.
-- Popular enough and old enough where the forge exposes the data: at least 35 stars/favorites and a
-  project creation date at least 4 months old (bloat control — see `reference/criteria.md`; sources
+- Popular enough and old enough where the forge exposes the data: at least 100 stars/favorites and a
+  project creation date at least 8 months old (bloat control — see `reference/criteria.md`; sources
   with no reliable star/creation data — including suspicious or inflated stars — require independent
   evidence of real users/interest, and `platform: "other"` means no forge data — do not guess).
+  Passing these minimums is not enough: apps close to the thresholds (under 300 stars, under 12
+  months old) or with weak popularity/maintenance signals belong in the **case-by-case review**
+  bucket, not `ready` — see `reference/criteria.md`. Where a real upstream repo exists (including
+  one linked from an F-Droid listing/website/README), use it for these gates rather than a
+  gate-exempt wrapper.
 - No duplicate id/URL against the repo or another open PR.
 - No moral flag (gambling/betting, adult/NSFW, drugs/alcohol/tobacco, or a documented significant
   Israeli state/ownership tie — see `reference/criteria.md`).
 
-Everything else goes in `fixable`, `needs-review`, or `not-ready`. You may override your own
-classification with judgment, but say why.
+Everything else goes in `case-by-case`, `fixable`, `needs-review`, or `not-ready`. You may override
+your own classification with judgment, but say why.
 
 ## Guardrails (non-negotiable)
 
 - Never merge, push, comment, or close without the user's explicit consent for that action.
-- Consent is per batch, not per PR: report first, ask once, then act on the approved set.
+- Consent is per batch, not per PR: present the review first, then act only on the approved set
+  recorded in the review UI's final `review-decisions.json`. Draft state is never consent.
+- Default to the shared interactive review UI (Phase 3) instead of the question tool; fall back to a
+  Markdown report plus explicit user approval only if the UI cannot run.
 - Merge one PR at a time, verify each merge, stop and report on the first failure.
 - Never force-push. Never amend or rewrite a contributor's commits; add a fix commit instead.
 - Never delete branches. Never push to `main` except the agreed merge-then-fix fallback.
@@ -87,12 +95,19 @@ body,comments` and `gh pr diff <n>` when semantic checks are needed:
   source belongs to the named app and is official (forks need renamed package + display name).
 - Recency: apply the 12-month rule to `checks.sources[]`, but apply the self-contained-app exception
   from `reference/criteria.md` with your own judgment; check release assets exist for GitHub.
-- Popularity/age: check `stars` (≥35 where the forge counts stars) and `created` (≥4 months where a
+- Popularity/age: check `stars` (≥100 where the forge counts stars) and `created` (≥8 months where a
   creation date exists) on `checks.sources[]`; `platform: "other"` has no forge data — don't guess.
   If stars or commit history look inflated/bot-driven, ignore them and treat the source as
   unstarred. For closed-source apps, standalone websites, and suspicious sources, require
   independent evidence of real users/interest (relevant Reddit/community threads, reviews, release
   history) and reject unproven apps — see `reference/criteria.md`.
+- Real upstream source: where the real source repo is available (even if the config uses an
+  F-Droid/website/DirectAPKLink wrapper), track it down and apply the star/age/activity gates to
+  it; do not accept a gate-exempt wrapper when the actual repo fails the gates.
+- Near-threshold/weak-traction callout: even when stars/age pass (or the source is exempt), flag for
+  case-by-case review when signals are marginal (e.g. <300 stars, <12 months old, last push/release
+  within ~3 months of the 12-month cutoff, thin independent evidence for a no-forge source, or a
+  single-maintainer/few-release project) — put it in `case-by-case`, not `ready`, and state why.
 - Rejected for stars/age: fetch the source README and check for an explicit Obtainium installation
   mention (badge, `obtainium://`, `apps.obtainium.imranr.dev`, "install with Obtainium"); call those
   apps out in the report — a mention does not override the gates by itself.
@@ -102,13 +117,18 @@ body,comments` and `gh pr diff <n>` when semantic checks are needed:
   precedent — see `reference/criteria.md`).
 - Scope: any file outside `public/data/apps/` changed, or config removals, need a reason.
 
-## Phase 3 — report and consent
+## Phase 3 — report, review UI, and consent
 
-Summarize in four buckets. Keep entries to one line; list concrete fixes for fixable PRs.
+Write the Markdown report under `/tmp/opencode/pr-review/report.md` and summarize in five buckets
+(keep entries to one line; list concrete fixes for fixable PRs and the weak signals for
+case-by-case items):
 
 ```markdown
 ## ✅ Ready to merge (N)
 - #1902 Binary Eye (de.markusfisch.android.binaryeye) @BlackWinnerYoshi
+
+## 🔎 Case-by-case review (N)
+- #1889 Small App (com.small.app) @author — 180 stars (near 100), created 10 months ago
 
 ## 🔧 Fixable (N)
 - #1888 LOD Recomp (org.cvlod.recomp) @kalpakprod
@@ -121,9 +141,36 @@ Summarize in four buckets. Keep entries to one line; list concrete fixes for fix
 - #1891 OpenXcom @kalpakprod — source inactive >12 months
 ```
 
-Then ask for consent with the question tool: `Merge all ready (recommended)`,
-`Merge all ready except flagged`, `Fix then merge fixable`, `Pick PRs manually`, `Cancel`.
-Record exactly which PR numbers were approved for merge and which for fixing.
+### Interactive review UI (default; do not use the question tool)
+
+This repo reuses Obtainium's shared local review UI through
+`.agents/shared/review-ui/run.mjs` (see its `README.md`; upstream schema lives in
+`<shared-ui>/README.md` inside the temp sparse checkout).
+
+1. Author `/tmp/opencode/pr-review/reviews.json` from the judgment pass using the shared PR-review
+   schema. Use categories `ready`, `case-by-case`, `fixable`, `needs-review`, and `not-ready`.
+   Include `summary`, `opinion`, `recommendation`, `recommendedAction`, `checks`, `concerns`,
+   `quotes`, and overlap/conflict notes where relevant. Do not hide near-threshold apps in `ready`.
+2. Start the UI in the background from the repo root:
+
+   ```bash
+   node .agents/shared/review-ui/run.mjs --dir /tmp/opencode/pr-review
+   ```
+
+   Give the user the printed URL (default `http://127.0.0.1:8765`). The launcher normalizes this
+   repo's `prs.json` into `ui-prs.json` and reuses Obtainium's shared server/UI by
+   sparse-checkout of `ImranR98/Obtainium` into the temp directory
+   `/tmp/opencode/obtainium-review-ui` (no dependency on a local Obtainium checkout).
+3. Draft answers save to `review-state.json`. Only the user's **Final submit** writes
+   `review-decisions.json`; do not act on drafts, and never treat a draft or chat message as final
+   consent. When the decisions file exists, read it and execute only the selected choices/notes.
+4. If the UI cannot run, provide the Markdown report and ask for explicit approval in the
+   conversation (no question tool).
+
+Map final choices to actions: `merge` → Phase 4; `fix-merge` → Phase 5 then Phase 4;
+`request-changes` / `merge-after-author` / `close` / `hold` / `custom` → do only what the user's
+selected choice and notes explicitly authorize, following the guardrails (including no GitHub
+comment/close unless approved).
 
 ## Phase 4 — merge approved PRs (one at a time)
 
