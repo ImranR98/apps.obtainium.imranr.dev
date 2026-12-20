@@ -33,6 +33,7 @@
             "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"apkFilterRegEx\":\"betaoss\",\"autoApkFilterByArch\":true}"
         }
     ],
+    "apkVerificationLocation": "https://fluxer.com/download/android#android-signing-heading",
     "icon": "https://fluxer.com/static/img/web-apple-touch-icon.d11b564b6ae672d1.png",
     "categories": [
         "community_clients"
