@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "com.samyak.repostore",
+        "url": "https://github.com/samyak2403/RepoStore",
+        "author": "Samyak Kamble",
+        "name": "RepoStore"
+    },
+    "icon": "https://raw.githubusercontent.com/samyak2403/RepoStore/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+    "categories": [
+        "downloader_and_manager"
+    ],
+    "description": {
+        "en": "Discover, install, and update Android apps directly from GitHub releases."
+    }
+}
