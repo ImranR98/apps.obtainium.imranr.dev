@@ -1,0 +1,13 @@
+{
+    "config": {
+        "id": "software.mdev.bookstracker",
+        "url": "https://github.com/mateusz-bak/openreads",
+        "author": "mateusz-bak",
+        "name": "Openreads"
+    },
+    "icon": "https://raw.githubusercontent.com/mateusz-bak/openreads/master/fastlane/metadata/android/en-US/images/icon.png",
+    "categories": ["utilities"],
+    "description": {
+        "en": "Private and open source books tracker, organizer and reading list."
+    }
+}
