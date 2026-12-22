@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "co.banano.natriumwallet",
+        "url": "https://github.com/appditto/natrium_wallet_flutter",
+        "author": "Appditto",
+        "name": "Natrium"
+    },
+    "icon": "https://raw.githubusercontent.com/appditto/natrium_wallet_flutter/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "categories": [
+        "finance"
+    ],
+    "description": {
+        "en": "Self-custodial wallet for the Nano (XNO) cryptocurrency, with QR send and receive, contacts, biometric lock and paper wallet import."
+    }
+}
