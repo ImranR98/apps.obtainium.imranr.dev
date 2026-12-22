@@ -1,0 +1,13 @@
+{
+    "config": {
+        "id": "com.leadaxe.lxbox",
+        "url": "https://github.com/Leadaxe/LxBox",
+        "author": "Leadaxe",
+        "name": "L×Box"
+    },
+    "icon": "https://raw.githubusercontent.com/Leadaxe/LxBox/main/fastlane/metadata/android/en-US/images/icon.png",
+    "categories": ["vpn"],
+    "description": {
+        "en": "VPN and proxy client for Android built on a sing-box fork"
+    }
+}
