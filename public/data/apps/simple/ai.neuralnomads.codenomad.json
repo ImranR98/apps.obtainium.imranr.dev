@@ -1,0 +1,16 @@
+{
+    "config": {
+        "id": "ai.neuralnomads.codenomad",
+        "url": "https://github.com/NeuralNomadsAI/CodeNomad",
+        "author": "NeuralNomadsAI",
+        "name": "CodeNomad"
+    },
+    "icon": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/dev/images/CodeNomad-Icon.png",
+    "categories": [
+        "research_and_development",
+        "utilities"
+    ],
+    "description": {
+        "en": "Open-source native client for OpenCode. Monitor and reply to parallel coding-agent sessions, Git worktrees and scheduled Missions from your phone over encrypted remote pairing with no open inbound ports."
+    }
+}
