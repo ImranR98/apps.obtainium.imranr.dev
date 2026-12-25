@@ -1,0 +1,13 @@
+{
+    "config": {
+        "id": "nl.madebypatrick.apps2samsung",
+        "url": "https://github.com/Apps2Samsung/Apps2Samsung",
+        "author": "Apps2Samsung",
+        "name": "Apps2Samsung"
+    },
+    "icon": "https://raw.githubusercontent.com/Apps2Samsung/Apps2Samsung/ae3367598cd8f95f1c248d45e633765fa2266f67/.github/jellyfin-tizen-logo.svg",
+    "categories": ["utilities"],
+    "description": {
+        "en": "https://github.com/Apps2Samsung/Apps2Samsung"
+    }
+}
