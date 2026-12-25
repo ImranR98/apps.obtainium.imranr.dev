@@ -1,0 +1,17 @@
+{
+    "config": {
+        "id": "cl.coders.faketraveler",
+        "url": "https://f-droid.org/packages/cl.coders.faketraveler/",
+        "author": "Matías Castillo Felmer",
+        "name": "FakeTraveler"
+    },
+    "icon": "https://f-droid.org/repo/cl.coders.faketraveler/en-US/icon.png",
+    "categories": [
+        "privacy_and_anonymity",
+        "system",
+        "utilities"
+    ],
+    "description": {
+        "en": "Fake where your phone is located (Mock location for Android)."
+    }
+}

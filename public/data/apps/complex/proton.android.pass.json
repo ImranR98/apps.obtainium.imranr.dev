@@ -5,13 +5,11 @@
             "url": "https://protonapps.com/protonpass-android",
             "author": "Proton AG",
             "name": "Proton Pass",
-            "preferredApkIndex": 0,
-            "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"requestHeader\":[{\"requestHeader\":\"User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36\"}],\"defaultPseudoVersioningMethod\":\"APKLinkHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false}",
-            "overrideSource": "HTML"
+            "additionalSettings": "{\"defaultPseudoVersioningMethod\":\"ETag\"}"
         }
     ],
-    "icon": "https://github.com/protonpass/android-pass/blob/main/app/src/main/ic_launcher-playstore.png?raw=true",
     "apkVerificationLocation": "https://protonapps.com/protonpass-android#hash",
+    "icon": "https://raw.githubusercontent.com/protonpass/android-pass/ef25b770ea6816dc190d9136994898690be383ca/.idea/icon.svg",
     "categories": [
         "password_and_authentication"
     ],

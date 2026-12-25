@@ -1,0 +1,25 @@
+{
+    "configs": [
+        {
+            "id": "com.gh4a",
+            "url": "https://github.com/slapperwan/gh4a",
+            "author": "Azwan Adli",
+            "name": "OctoDroid",
+            "altLabel": "built and signed by the original developer"
+        },
+        {
+            "id": "com.gh4a",
+            "url": "https://f-droid.org/packages/com.gh4a/",
+            "author": "Azwan Adli",
+            "name": "OctoDroid",
+            "altLabel": "built and signed by F-Droid"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/slapperwan/gh4a/00c5a7d1c549871e7a021294ef1eefd7c3c1fe01/artwork/octodroid.svg",
+    "categories": [
+        "community_clients"
+    ],
+    "description": {
+        "en": "Provides access to GitHub and lets you stay connected with your network. Formerly known as Gh4a Android Github."
+    }
+}

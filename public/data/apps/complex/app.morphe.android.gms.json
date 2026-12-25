@@ -1,0 +1,28 @@
+{
+    "configs": [
+        {
+            "id": "app.morphe.android.gms",
+            "url": "https://github.com/MorpheApp/MicroG-RE",
+            "author": "Morphe",
+            "name": "Morphe MicroG",
+            "altLabel": "icon",
+            "additionalSettings": "{\"apkFilterRegEx\":\"microg-(\\\\d+\\\\.\\\\d+\\\\.\\\\d+(-dev\\\\.\\\\d+)?)(-(?!no)icon-.+)?\\\\.apk$\"}"
+        },
+        {
+            "id": "app.morphe.android.gms",
+            "url": "https://github.com/MorpheApp/MicroG-RE",
+            "author": "Morphe",
+            "name": "Morphe MicroG",
+            "altLabel": "noicon",
+            "additionalSettings": "{\"apkFilterRegEx\":\"noicon\"}"
+        }
+    ],
+    "apkVerificationLocation": "https://github.com/MorpheApp/MicroG-RE/blob/main/README.md#:~:text=version.apk).-,APK%20signature,-app.morphe.android",
+    "icon": "https://avatars.githubusercontent.com/u/2758598",
+    "categories": [
+        "system"
+    ],
+    "description": {
+        "en": "Free implementation of Play Services to use Morphe-patched apps without root."
+    }
+}

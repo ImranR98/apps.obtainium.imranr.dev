@@ -1,0 +1,26 @@
+{
+    "configs": [
+        {
+            "id": "com.aurora.adroid",
+            "url": "https://gitlab.com/AuroraOSS/auroradroid",
+            "author": "Aurora OSS",
+            "name": "Aurora Droid",
+            "altLabel": "built and signed by the original developer"
+        },
+        {
+            "id": "com.aurora.adroid",
+            "url": "https://f-droid.org/packages/com.aurora.adroid/",
+            "author": "Aurora OSS",
+            "name": "Aurora Droid",
+            "altLabel": "built and signed by F-Droid"
+        }
+    ],
+    "apkVerificationLocation": "https://auroraoss.com/aurora-store",
+    "icon": "https://gitlab.com/uploads/-/system/project/avatar/12469948/icon.png",
+    "categories": [
+        "downloader_and_manager"
+    ],
+    "description": {
+        "en": "An alternative to the default F-Droid app"
+    }
+}
