@@ -1,0 +1,17 @@
+{
+    "config": {
+        "id": "io.github.mobilenaut.b64",
+        "url": "https://github.com/mobilenaut/b64",
+        "author": "mobilenaut",
+        "name": "b64"
+    },
+    "icon": "https://raw.githubusercontent.com/mobilenaut/b64/main/fastlane/metadata/android/en-US/images/icon.png",
+    "categories": [
+        "privacy_and_anonymity",
+        "image_manipulation",
+        "utilities"
+    ],
+    "description": {
+        "en": "Offline Android utility for stripping hidden metadata from JPEG/PNG images and encoding/decoding Base64 payloads locally."
+    }
+}
