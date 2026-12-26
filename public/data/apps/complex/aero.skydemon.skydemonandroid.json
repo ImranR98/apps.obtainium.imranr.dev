@@ -1,0 +1,19 @@
+{
+    "configs": [
+        {
+            "id": "aero.skydemon.skydemonandroid",
+            "url": "https://skydemon.aero/start/android",
+            "author": "Divelements Limited",
+            "name": "SkyDemon",
+            "additionalSettings": "{\"customLinkFilterRegex\":\"start/android\\\\?version=\\\\d+\\\\.\\\\d+\\\\.\\\\d+\",\"versionExtractionRegEx\":\"version=(\\\\d+\\\\.\\\\d+\\\\.\\\\d+)\",\"matchGroupToUse\":\"$1\"}",
+            "overrideSource": "HTML"
+        }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/Ft1Wf7rXkOhJQh7tlhvSwVtqkiC6uLjj2nomB3VaqhQYe9mOyrZak22l2HoRkEB7Dq6rrEFl24-YT9bLY1gI",
+    "categories": [
+        "maps_and_navigation"
+    ],
+    "description": {
+        "en": "SkyDemon VFR flight planning and in-flight navigation for Android."
+    }
+}
