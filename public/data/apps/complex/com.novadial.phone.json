@@ -17,7 +17,7 @@
             "additionalSettings": "{\"apkFilterRegEx\":\"NovaDial-v(\\\\d+.+)-Bundled\\\\.apk$\"}"
         }
     ],
-    "icon": "https://f-droid.org/repo/com.novadial.phone/en-US/icon.png",
+    "icon": "https://raw.githubusercontent.com/dhilipmpms/NovaDial/4eaab677a5d0e676c94361e1427a7312311721d5/graphics/icon.svg",
     "categories": [
         "contacts",
         "dialer"
