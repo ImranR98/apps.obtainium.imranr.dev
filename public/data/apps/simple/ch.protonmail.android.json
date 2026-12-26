@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "ch.protonmail.android",
+        "url": "https://github.com/ProtonMail/android-mail",
+        "author": "Proton AG",
+        "name": "Proton Mail"
+    },
+    "icon": "https://raw.githubusercontent.com/ProtonMail/android-mail/main/app/src/main/ic_launcher-playstore.png",
+    "categories": [
+        "email_clients"
+    ],
+    "description": {
+        "en": "Secure email with end-to-end encryption for your Android devices."
+    }
+}

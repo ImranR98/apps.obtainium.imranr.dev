@@ -5,16 +5,7 @@
             "url": "https://github.com/AdguardTeam/AdguardForAndroid",
             "author": "AdGuard",
             "name": "AdGuard",
-            "additionalSettings": "{\"apkFilterRegEx\": \"adguard-[0-9.]+\\\\.apk$\"}",
-            "altLabel": "Official"
-        },
-        {
-            "id": "com.adguard.android",
-            "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
-            "author": "FiorenMas",
-            "name": "Adguard (FiorenMas / hoo-dles)",
-            "additionalSettings": "{\"apkFilterRegEx\":\"^adguard-hoo-dles\\\\.apk$\",\"autoApkFilterByArch\":true,\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}",
-            "altLabel": "FiorenMas (hoo-dles)"
+            "additionalSettings": "{\"apkFilterRegEx\": \"adguard-[0-9.]+\\\\.apk$\"}"
         }
     ],
     "icon": "https://adguard.com/apple-touch-icon.png",
