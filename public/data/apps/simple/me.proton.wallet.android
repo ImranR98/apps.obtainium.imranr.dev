@@ -1,0 +1,13 @@
+{
+    "config": {
+        "id": "me.proton.wallet.android",
+        "url": "https://proton.me/download/WalletAndroid/ProtonWallet-Android.apk",
+        "author": "Proton",
+        "name": "Proton Wallet"
+    },
+    "icon": "https://avatars.githubusercontent.com/u/176329814?s=200&v=4",
+    "categories": ["finance"],
+    "description": {
+        "en": "A secure, self-custodial Bitcoin wallet"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "config": {
+        "id": "net.waterfox.android.release",
+        "url": "https://github.com/BrowserWorks/waterfox-android",
+        "author": "BrowserWorks",
+        "name": "Waterfox"
+    },
+    "icon": "https://play-lh.googleusercontent.com/YbbLHPjX3YblhrJC6FQruuwtR4zO4O6Os8Ulk8CGhfQYly9phYdyouACcDTC-rLAtvByjiItd9haqOjQz6WBWQ=w480-h960-rw",
+    "categories": [
+        "browser",
+        "privacy_and_anonymity",
+        "document_and_pdf_viewer"
+    ],
+    "description": {
+        "en": "Waterfox is a free, open source web browser focused on privacy out of the box and customisation to your taste. It has built-in ad blocking, private and anonymised DNS, no telemetry and no data collection. Plus, a variety of quality of life features."
+    }
+}
