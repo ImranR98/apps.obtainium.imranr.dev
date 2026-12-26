@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.waze",
+            "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+            "author": "FiorenMas",
+            "name": "Waze (FiorenMas / rushiranpise)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^waze-rushiranpise\\\\.apk$\",\"autoApkFilterByArch\":true,\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "maps_and_navigation"
+    ],
+    "description": {
+        "en": "Unofficial Waze build with rushiranpise patches, distributed by FiorenMas. Get driving directions and community traffic reports."
+    }
+}

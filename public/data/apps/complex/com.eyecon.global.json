@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.eyecon.global",
+            "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+            "author": "FiorenMas",
+            "name": "EyeconCaller (FiorenMas / Paresh)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^eyecon-caller-arm64-v8a-paresh\\\\.apk$\",\"autoApkFilterByArch\":true,\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "dialer"
+    ],
+    "description": {
+        "en": "Unofficial EyeconCaller build with Paresh patches, distributed by FiorenMas. Caller identification and contact management. The source marks these patches outdated."
+    }
+}
