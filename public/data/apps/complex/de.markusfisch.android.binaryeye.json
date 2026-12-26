@@ -1,0 +1,25 @@
+{
+    "configs": [
+        {
+            "id": "de.markusfisch.android.binaryeye",
+            "url": "https://github.com/markusfisch/BinaryEye",
+            "author": "Markus Fisch",
+            "name": "Binary Eye",
+            "altLabel": "built and signed by the original developer"
+        },
+        {
+            "id": "de.markusfisch.android.binaryeye",
+            "url": "https://f-droid.org/packages/de.markusfisch.android.binaryeye/",
+            "author": "Markus Fisch",
+            "name": "Binary Eye",
+            "altLabel": "built and signed by F-Droid"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/markusfisch/BinaryEye/e58840541331de07c9bbb925e70ca489265a6cde/svg/google_play_icon.svg",
+    "categories": [
+        "barcode_scanner"
+    ],
+    "description": {
+        "en": "Yet another barcode scanner for Android"
+    }
+}
