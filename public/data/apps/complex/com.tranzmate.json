@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.tranzmate",
+            "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+            "author": "FiorenMas",
+            "name": "Moovit (FiorenMas / kveld9)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^moovit-kveld9\\\\.apk$\",\"autoApkFilterByArch\":true,\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "maps_and_navigation"
+    ],
+    "description": {
+        "en": "Unofficial Moovit build with kveld9 patches, distributed by FiorenMas. Plan journeys using public transport."
+    }
+}

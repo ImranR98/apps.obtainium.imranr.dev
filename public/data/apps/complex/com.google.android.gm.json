@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.google.android.gm",
+            "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+            "author": "FiorenMas",
+            "name": "Gmail (FiorenMas / bearinmindcat)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^gmail-bearinmindcat\\\\.apk$\",\"autoApkFilterByArch\":true,\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "email_clients"
+    ],
+    "description": {
+        "en": "Unofficial Gmail build with bearinmindcat patches, distributed by FiorenMas. Read and manage Gmail messages."
+    }
+}

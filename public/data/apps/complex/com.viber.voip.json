@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.viber.voip",
+            "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+            "author": "FiorenMas",
+            "name": "Viber (FiorenMas / DeRevanced)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^viber-derevanced\\\\.apk$\",\"autoApkFilterByArch\":true,\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "messaging"
+    ],
+    "description": {
+        "en": "Unofficial Viber build with DeRevanced patches, distributed by FiorenMas. Send messages and make voice or video calls."
+    }
+}

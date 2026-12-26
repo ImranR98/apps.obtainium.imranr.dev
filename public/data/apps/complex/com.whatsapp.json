@@ -6,7 +6,16 @@
             "author": "WhatsApp LLC",
             "name": "WhatsApp",
             "additionalSettings": "{\"requestHeader\":[]}",
-            "overrideSource": "DirectAPKLink"
+            "overrideSource": "DirectAPKLink",
+            "altLabel": "Official"
+        },
+        {
+            "id": "com.whatsapp",
+            "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+            "author": "FiorenMas",
+            "name": "WhatsApp (FiorenMas / MightyMich)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^whatsapp-arm64-v8a-mightymich\\\\.apk$\",\"autoApkFilterByArch\":true,\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}",
+            "altLabel": "FiorenMas (MightyMich)"
         }
     ],
     "icon": "https://play-lh.googleusercontent.com/bYtqbOcTYOlgc6gqZ2rwb8lptHuwlNE75zYJu6Bn076-hTmvd96HH-6v7S0YUAAJXoJN",

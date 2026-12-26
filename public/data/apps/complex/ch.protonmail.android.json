@@ -1,0 +1,26 @@
+{
+    "configs": [
+        {
+            "id": "ch.protonmail.android",
+            "url": "https://github.com/ProtonMail/android-mail",
+            "author": "Proton AG",
+            "name": "Proton Mail",
+            "altLabel": "Official"
+        },
+        {
+            "id": "ch.protonmail.android",
+            "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+            "author": "FiorenMas",
+            "name": "Proton mail (FiorenMas / DeRevanced)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^protonmail-derevanced\\\\.apk$\",\"autoApkFilterByArch\":true,\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}",
+            "altLabel": "FiorenMas (DeRevanced)"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/ProtonMail/android-mail/main/app/src/main/ic_launcher-playstore.png",
+    "categories": [
+        "email_clients"
+    ],
+    "description": {
+        "en": "Secure email with end-to-end encryption for your Android devices."
+    }
+}
