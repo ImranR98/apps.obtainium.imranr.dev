@@ -8,6 +8,7 @@
             "additionalSettings": "{\"includePrereleases\":false,\"apkFilterRegEx\":\"^calendula_v\"}"
         }
     ],
+    "apkVerificationLocation": "https://codeberg.org/jlmakiola/calendula/src/commit/e1931f6eb404c92c56e45065532464b6b85cb362/README.md#verifying-the-apk",
     "icon": "https://codeberg.org/jlmakiola/calendula/raw/commit/0132201cf9751c67d1a1b16b0241d09b493adf8f/design/icon/calendula_launcher.svg",
     "categories": [
         "calendar"

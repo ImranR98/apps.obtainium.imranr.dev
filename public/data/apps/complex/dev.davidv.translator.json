@@ -5,18 +5,27 @@
             "url": "https://github.com/DavidVentura/offline-translator",
             "author": "David Ventura",
             "name": "Offline Translator",
-            "altLabel": "arm64",
-            "additionalSettings": "{\"apkFilterRegEx\":\"arm64\"}"
+            "altLabel": "arm64-v8a",
+            "additionalSettings": "{\"apkFilterRegEx\":\"translator-arm64-\\\\d\"}"
         },
         {
             "id": "dev.davidv.translator",
             "url": "https://github.com/DavidVentura/offline-translator",
             "author": "David Ventura",
             "name": "Offline Translator",
-            "altLabel": "armv7",
-            "additionalSettings": "{\"apkFilterRegEx\":\"armv7\"}"
+            "altLabel": "arm64-v8a (noAccessibility)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"translator-arm64-noaccessibility-\\\\d\"}"
+        },
+        {
+            "id": "dev.davidv.translator",
+            "url": "https://github.com/DavidVentura/offline-translator",
+            "author": "David Ventura",
+            "name": "Offline Translator",
+            "altLabel": "armeabi-v7a",
+            "additionalSettings": "{\"apkFilterRegEx\":\"translator-armv7-\\\\d\"}"
         }
     ],
+    "apkVerificationLocation": "https://github.com/DavidVentura/offline-translator/blob/76d562f10166aee01e4a93c9e9c58b31c2649c00/README.md#verification-info",
     "icon": "https://f-droid.org/repo/dev.davidv.translator/en-US/icon.png",
     "categories": [
         "translation"
