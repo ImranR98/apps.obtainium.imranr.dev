@@ -3,10 +3,17 @@
         {
             "id": "at.bitfire.davdroid",
             "url": "https://github.com/bitfireAT/davx5-ose",
-            "author": "bitfireAT",
+            "author": "bitfire web engineering",
             "name": "DAVx⁵",
-            "preferredApkIndex": 0,
-            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"sortMethodChoice\":\"date\",\"useLatestAssetDateAsReleaseDate\":false,\"releaseTitleAsVersion\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"minimumUpdateAgeDays\":\"\",\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"allowedSigningCertHashes\":\"\",\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false,\"includeZips\":false,\"zippedApkFilterRegEx\":\"\",\"includeTarballs\":false,\"tarballedApkFilterRegEx\":\"\"}"
+            "altLabel": "built and signed by the original developer",
+            "additionalSettings": "{\"includePrereleases\":false,\"versionExtractionRegEx\":\"v(.+)\",\"matchGroupToUse\":\"$1\"}"
+        },
+        {
+            "id": "at.bitfire.davdroid",
+            "url": "https://f-droid.org/packages/at.bitfire.davdroid/",
+            "author": "bitfire web engineering",
+            "name": "DAVx⁵",
+            "altLabel": "built and signed by F-Droid"
         }
     ],
     "icon": "https://f-droid.org/repo/at.bitfire.davdroid/en-US/icon.png",
@@ -14,6 +21,6 @@
         "synchronisation"
     ],
     "description": {
-        "en": "Open-source CalDAV/CardDAV synchronisation client for Android."
+        "en": "DAVx⁵ (formerly DAVdroid) is an open-source CalDAV/CardDAV suite and sync app for Android. You can also access your online files (WebDAV) with it."
     }
 }

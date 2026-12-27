@@ -8,13 +8,13 @@
             "overrideSource": "GitLab"
         }
     ],
-    "icon": "https://f-droid.org/repo/org.framasoft.peertube/en-US/icon.png",
+    "icon": "https://framagit.org/framasoft/peertube/mobile-application/-/raw/cbbb0e0205e314d685bd2dfc4570f9f6038aecb7/assets/icon.png",
     "categories": [
-        "video_player",
+        "community_clients",
         "media_frontends",
-        "community_clients"
+        "video_player"
     ],
     "description": {
-        "en": "PeerTube mobile app: discover videos while caring for your attention."
+        "en": "Discover the official PeerTube app, designed to enhance your video-sharing experience. Browse, watch, publish and interact with content from more than a thousand PeerTube platforms in a user-friendly and seamless way."
     }
 }
