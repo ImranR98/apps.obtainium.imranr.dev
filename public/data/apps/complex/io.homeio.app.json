@@ -1,0 +1,19 @@
+{
+    "configs": [
+        {
+            "id": "io.homeio.app",
+            "url": "https://github.com/doctor-io/homeio/releases/latest/download/homeio.apk",
+            "author": "doctor-io",
+            "name": "Homeio",
+            "overrideSource": "DirectAPKLink"
+        }
+    ],
+    "icon": "https://homeio.app/icon.webp",
+    "categories": [
+        "utilities",
+        "file_manager"
+    ],
+    "description": {
+        "en": "Companion app for a self-hosted Homeio server. Manage apps, browse files and photos, and back up phone photos. Requires a Homeio server."
+    }
+}
