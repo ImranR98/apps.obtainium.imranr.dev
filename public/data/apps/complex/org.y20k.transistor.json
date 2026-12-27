@@ -5,13 +5,29 @@
             "url": "https://codeberg.org/y20k/transistor",
             "author": "y20k",
             "name": "Transistor",
-            "preferredApkIndex": 0,
-            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\"}"
+            "altLabel": "no Google Cast (Codeberg/IzzyOnDroid)",
+            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"apkFilterRegEx\":\"release\"}"
+        },
+        {
+            "id": "org.y20k.transistor",
+            "url": "https://f-droid.org/packages/org.y20k.transistor/",
+            "author": "y20k",
+            "name": "Transistor",
+            "altLabel": "no Google Cast (F-Droid)"
+        },
+        {
+            "id": "org.y20k.transistor",
+            "url": "https://codeberg.org/y20k/transistor",
+            "author": "y20k",
+            "name": "Transistor",
+            "altLabel": "with Google Cast (non-free)",
+            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"apkFilterRegEx\":\"beta\"}"
         }
     ],
-    "icon": "https://f-droid.org/repo/org.y20k.transistor/en-US/icon.png",
+    "icon": "https://codeberg.org/y20k/transistor/raw/commit/0426a375fb239046859611ffa183aa0e075209f0/assets/transistor-app-icon-current.svg",
     "categories": [
-        "music","media_frontends"
+        "media_frontends",
+        "music"
     ],
     "description": {
         "en": "Transistor is an app with a minimalistic approach for listening to radio programs over the internet."

@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "de.jeanlucmakiola.calendula.offline",
+            "url": "https://codeberg.org/jlmakiola/calendula",
+            "author": "Jean-Luc Makiola",
+            "name": "Calendula Offline",
+            "additionalSettings": "{\"includePrereleases\":false,\"apkFilterRegEx\":\"^calendula-offline_v\"}"
+        }
+    ],
+    "icon": "https://codeberg.org/jlmakiola/calendula/raw/commit/0132201cf9751c67d1a1b16b0241d09b493adf8f/design/icon/calendula_launcher.svg",
+    "categories": [
+        "calendar"
+    ],
+    "description": {
+        "en": "A calendar app for Android in true Material 3 Expressive. It syncs with Nextcloud or any CalDAV server, or stays entirely on your phone. Want a guarantee? Calendula Offline has no internet permission."
+    }
+}
