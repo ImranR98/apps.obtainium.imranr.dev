@@ -6,34 +6,18 @@
             "author": "Thibault Deckers",
             "name": "Aves",
             "altLabel": "universal (Play)",
-            "additionalSettings": "{\"apkFilterRegEx\":\"play\"}"
+            "additionalSettings": "{\"apkFilterRegEx\":\"app-play-release\\\\.apk$\"}"
         },
         {
             "id": "deckers.thibault.aves",
             "url": "https://github.com/deckerst/aves",
             "author": "Thibault Deckers",
             "name": "Aves",
-            "altLabel": "arm64-v8a (Izzy)",
-            "additionalSettings": "{\"apkFilterRegEx\":\"arm64-v8a\"}"
-        },
-        {
-            "id": "deckers.thibault.aves",
-            "url": "https://github.com/deckerst/aves",
-            "author": "Thibault Deckers",
-            "name": "Aves",
-            "altLabel": "armeabi-v7a (Izzy)",
-            "additionalSettings": "{\"apkFilterRegEx\":\"armeabi-v7a\"}"
-        },
-        {
-            "id": "deckers.thibault.aves",
-            "url": "https://github.com/deckerst/aves",
-            "author": "Thibault Deckers",
-            "name": "Aves",
-            "altLabel": "x86_64 (Izzy)",
-            "additionalSettings": "{\"apkFilterRegEx\":\"x86_64\"}"
+            "altLabel": "arm64-v8a/armeabi-v7a/x86_64 (Izzy)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"app-izzy\"}"
         }
     ],
-    "icon": "https://play-lh.googleusercontent.com/hjNJiZPUKWphA9rFPpydtR7S2ZvK1fgWLmdV4Srgse6wgphbf1pwrWbe0rb7Yg2DxxyVQfX-EZHXMHhxsKU=s0?imgmax=0",
+    "icon": "https://raw.githubusercontent.com/deckerst/aves/67363ae258e80c57e0e0cad4afede1f9ccf83d96/aves_logo.svg",
     "categories": [
         "image_viewer_and_gallery",
         "video_player"

@@ -5,27 +5,18 @@
             "url": "https://github.com/deckerst/aves",
             "author": "Thibault Deckers",
             "name": "Aves Libre",
-            "altLabel": "arm64-v8a",
-            "additionalSettings": "{\"apkFilterRegEx\":\"arm64-v8a\"}"
+            "altLabel": "arm64-v8a/armeabi-v7a/x86_64 (GitHub build)",
+            "additionalSettings": "{\"apkFilterRegEx\":\"app-libre(?!-release\\\\.aab$)\"}"
         },
         {
             "id": "deckers.thibault.aves.libre",
-            "url": "https://github.com/deckerst/aves",
+            "url": "https://f-droid.org/packages/deckers.thibault.aves.libre/",
             "author": "Thibault Deckers",
             "name": "Aves Libre",
-            "altLabel": "armeabi-v7a",
-            "additionalSettings": "{\"apkFilterRegEx\":\"armeabi-v7a\"}"
-        },
-        {
-            "id": "deckers.thibault.aves.libre",
-            "url": "https://github.com/deckerst/aves",
-            "author": "Thibault Deckers",
-            "name": "Aves Libre",
-            "altLabel": "x86_64",
-            "additionalSettings": "{\"apkFilterRegEx\":\"x86_64\"}"
+            "altLabel": "arm64-v8a/armeabi-v7a/x86_64 (F-Droid build)"
         }
     ],
-    "icon": "https://f-droid.org/repo/deckers.thibault.aves.libre/en-US/icon.png",
+    "icon": "https://raw.githubusercontent.com/deckerst/aves/67363ae258e80c57e0e0cad4afede1f9ccf83d96/aves_logo.svg",
     "categories": [
         "image_viewer_and_gallery",
         "video_player"
