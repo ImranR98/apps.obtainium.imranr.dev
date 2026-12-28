@@ -2,14 +2,24 @@
     "configs": [
         {
             "id": "com.cheogram.android",
-            "url": "https://f-droid.org/packages/com.cheogram.android",
+            "url": "https://f-droid.org/packages/com.cheogram.android/",
             "author": "Soprani.ca",
             "name": "Cheogram",
-            "preferredApkIndex": 0,
-            "additionalSettings": "{\"filterVersionsByRegEx\":\"\",\"trySelectingSuggestedVersionCode\":true,\"autoSelectHighestVersionCode\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"minimumUpdateAgeDays\":\"\",\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"allowedSigningCertHashes\":\"\",\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false}"
+            "overrideSource": null,
+            "altLabel": "stable",
+            "additionalSettings": "{\"allowedSigningCertHashes\":\"51:F6:B6:65:F6:6C:CE:94:A7:F7:AF:5F:10:B5:F2:CE:13:55:DB:13:82:6E:C7:D8:D9:8C:58:EA:84:2E:2E:94\"}"
+        },
+        {
+            "id": "com.cheogram.android",
+            "url": "https://cheogram.com/fdroid/pre-release/fdroid/repo?fingerprint=CCF52DC91163F16ABA9E5B150D816C3697B2C97DA056713BAC1EC426EC7EFEB2",
+            "author": "Soprani.ca",
+            "name": "Cheogram",
+            "overrideSource": "FDroidRepo",
+            "altLabel": "pre-release",
+            "additionalSettings": "{\"appIdOrName\":\"com.cheogram.android\",\"allowedSigningCertHashes\":\"CC:F5:2D:C9:11:63:F1:6A:BA:9E:5B:15:0D:81:6C:36:97:B2:C9:7D:A0:56:71:3B:AC:1E:C4:26:EC:7E:FE:B2\"}"
         }
     ],
-    "icon": "https://f-droid.org/repo/com.cheogram.android/en-US/icon.png",
+    "icon": "https://cheogram.com/cheogram.svg",
     "categories": [
         "messaging"
     ],
