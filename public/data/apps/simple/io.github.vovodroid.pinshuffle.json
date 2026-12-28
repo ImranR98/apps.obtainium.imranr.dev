@@ -1,0 +1,13 @@
+{
+    "config": {
+        "id": "io.github.vovodroid.pinshuffle",
+        "url": "https://github.com/vovodroid/PinShuffle",
+        "author": "Vovodroid",
+        "name": "PinShuffle"
+    },
+    "icon": "https://raw.githubusercontent.com/vovodroid/PinShuffle/refs/heads/main/metadata/en-Us/images/icon.png",
+    "categories": ["system"],
+    "description": {
+        "en": "This appliсation implements GraphenOS PIN scrambling feature. It runs as Accessibility Service and draws PIN digit keys in random way each login"
+    }
+}
