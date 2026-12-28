@@ -2,7 +2,7 @@
     "configs": [
         {
             "id": "app.morphe.android.gms",
-            "url": "https://github.com/MorpheApp/MicroG-RE",
+            "url": "https://github.com/MorpheApp/morphe-microg",
             "author": "Morphe",
             "name": "Morphe MicroG",
             "altLabel": "icon",
@@ -10,14 +10,14 @@
         },
         {
             "id": "app.morphe.android.gms",
-            "url": "https://github.com/MorpheApp/MicroG-RE",
+            "url": "https://github.com/MorpheApp/morphe-microg",
             "author": "Morphe",
             "name": "Morphe MicroG",
             "altLabel": "noicon",
             "additionalSettings": "{\"apkFilterRegEx\":\"noicon\"}"
         }
     ],
-    "apkVerificationLocation": "https://github.com/MorpheApp/MicroG-RE/blob/main/README.md#:~:text=version.apk).-,APK%20signature,-app.morphe.android",
+    "apkVerificationLocation": "https://github.com/MorpheApp/morphe-microg/blob/main/README.md#:~:text=app.morphe.android.gms%0A0B%3A6C%3A95%3A15%3AAF%3AB1%3A95%3AFA%3AC5%3A96%3A01%3A69%3A6B%3AA0%3AA7%3A90%3A7A%3A0B%3A21%3A7C%3ACF%3A72%3A0B%3A43%3A14%3A84%3A27%3ACC%3AF6%3A43%3A43%3AE7",
     "icon": "https://avatars.githubusercontent.com/u/2758598",
     "categories": [
         "system"
