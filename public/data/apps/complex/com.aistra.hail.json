@@ -1,0 +1,25 @@
+{
+    "configs": [
+        {
+            "id": "com.aistra.hail",
+            "url": "https://github.com/aistra0528/Hail",
+            "author": "艾星 Aistra",
+            "name": "雹 Hail",
+            "altLabel": "built and signed by the original developer"
+        },
+        {
+            "id": "com.aistra.hail",
+            "url": "https://f-droid.org/packages/com.aistra.hail/",
+            "author": "艾星 Aistra",
+            "name": "雹 Hail",
+            "altLabel": "built and signed by F-Droid"
+        }
+    ],
+    "icon": "https://f-droid.org/repo/com.aistra.hail/en-US/icon.png",
+    "categories": [
+        "system"
+    ],
+    "description": {
+        "en": "Disable / Hide / Suspend / Uninstall Android apps without root."
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "configs": [
+        {
+            "id": "android.jonas.fakestandby",
+            "url": "https://github.com/JonasBernard/FakeStandby",
+            "author": "Jonas Bernard",
+            "name": "FakeStandby",
+            "altLabel": "built and signed by the original developer"
+        },
+        {
+            "id": "android.jonas.fakestandby",
+            "url": "https://f-droid.org/packages/android.jonas.fakestandby/",
+            "author": "Jonas Bernard",
+            "name": "FakeStandby",
+            "altLabel": "built and signed by F-Droid"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/JonasBernard/FakeStandby/692bb2ef192f60dbd040d1fc7514894bf43e9ead/branding/app_icon.svg",
+    "categories": [
+        "system"
+    ],
+    "description": {
+        "en": "An Android app for turning the screen off while keeping apps running."
+    }
+}

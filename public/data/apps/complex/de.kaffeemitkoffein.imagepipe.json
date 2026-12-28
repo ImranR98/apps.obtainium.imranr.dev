@@ -3,10 +3,16 @@
         {
             "id": "de.kaffeemitkoffein.imagepipe",
             "url": "https://codeberg.org/Starfish/Imagepipe",
-            "author": "Starfish",
+            "author": "Pawel Dube",
             "name": "Imagepipe",
-            "preferredApkIndex": 0,
-            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\"}"
+            "altLabel": "built and signed by the original developer"
+        },
+        {
+            "id": "de.kaffeemitkoffein.imagepipe",
+            "url": "https://f-droid.org/packages/de.kaffeemitkoffein.imagepipe/",
+            "author": "Pawel Dube",
+            "name": "Imagepipe",
+            "altLabel": "built and signed by F-Droid"
         }
     ],
     "icon": "https://f-droid.org/repo/de.kaffeemitkoffein.imagepipe/en-US/icon.png",

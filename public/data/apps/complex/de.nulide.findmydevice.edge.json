@@ -1,0 +1,29 @@
+{
+    "configs": [
+        {
+            "id": "de.nulide.findmydevice.edge",
+            "url": "https://packages.fmd-foss.org/fdroid/repo?fingerprint=4EB0318002FAE79A0E771422FF07468087E65ADB23F554C119636F2F0A0746B2",
+            "author": "Nulide",
+            "name": "FMD edge",
+            "overrideSource": "FDroidRepo",
+            "altLabel": "built and signed by the original developer",
+            "additionalSettings": "{\"appIdOrName\":\"de.nulide.findmydevice.edge\",\"pickHighestVersionCode\":false,\"trySelectingSuggestedVersionCode\":true,\"appName\":\"FMD edge\",\"allowInsecure\":false,\"allowedSigningCertHashes\":\"94:F4:04:BC:4B:9D:CD:2C:7D:F4:CE:42:00:0E:8E:CD:D4:CB:64:90:E0:4E:F7:D7:6C:A9:96:7E:61:82:EE:71\"}"
+        },
+        {
+            "id": "de.nulide.findmydevice.edge",
+            "url": "https://f-droid.org/packages/de.nulide.findmydevice.edge/",
+            "author": "Nulide",
+            "name": "FMD edge",
+            "overrideSource": null,
+            "altLabel": "built and signed by F-Droid",
+            "additionalSettings": "{\"pickHighestVersionCode\":false,\"trySelectingSuggestedVersionCode\":true,\"appName\":\"FMD edge\",\"allowInsecure\":false,\"allowedSigningCertHashes\":\"4E:E6:5F:83:8F:4D:B4:15:3A:4C:E9:34:47:02:22:03:5F:05:C5:B9:7A:30:13:3A:B5:C0:A9:99:E2:74:7D:A4\"}"
+        }
+    ],
+    "icon": "https://gitlab.com/fmd-foss/fmd-android/-/raw/ff4ab1b7ea9858bd53835cb14979249c883d5de9/FMD.svg",
+    "categories": [
+        "utilities"
+    ],
+    "description": {
+        "en": "Locate and control your device remotely."
+    }
+}

@@ -2,14 +2,24 @@
     "configs": [
         {
             "id": "de.nulide.findmydevice",
-            "url": "https://f-droid.org/packages/de.nulide.findmydevice",
+            "url": "https://packages.fmd-foss.org/fdroid/repo?fingerprint=4EB0318002FAE79A0E771422FF07468087E65ADB23F554C119636F2F0A0746B2",
             "author": "Nulide",
             "name": "FMD",
-            "preferredApkIndex": 0,
-            "additionalSettings": "{\"filterVersionsByRegEx\":\"\",\"trySelectingSuggestedVersionCode\":false,\"autoSelectHighestVersionCode\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"minimumUpdateAgeDays\":\"\",\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"allowedSigningCertHashes\":\"\",\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false}"
+            "overrideSource": "FDroidRepo",
+            "altLabel": "built and signed by the original developer",
+            "additionalSettings": "{\"appIdOrName\":\"de.nulide.findmydevice\",\"pickHighestVersionCode\":false,\"trySelectingSuggestedVersionCode\":true,\"appName\":\"FMD\",\"allowInsecure\":false,\"allowedSigningCertHashes\":\"94:F4:04:BC:4B:9D:CD:2C:7D:F4:CE:42:00:0E:8E:CD:D4:CB:64:90:E0:4E:F7:D7:6C:A9:96:7E:61:82:EE:71\"}"
+        },
+        {
+            "id": "de.nulide.findmydevice",
+            "url": "https://f-droid.org/packages/de.nulide.findmydevice/",
+            "author": "Nulide",
+            "name": "FMD",
+            "overrideSource": null,
+            "altLabel": "built and signed by F-Droid",
+            "additionalSettings": "{\"pickHighestVersionCode\":false,\"trySelectingSuggestedVersionCode\":true,\"appName\":\"FMD\",\"allowInsecure\":false,\"allowedSigningCertHashes\":\"87:A6:C1:36:F5:49:9D:B2:55:C9:3F:4D:38:4C:B1:A5:D3:14:F6:90:8F:2B:F1:97:E0:EC:07:ED:58:BB:58:72\"}"
         }
     ],
-    "icon": "https://f-droid.org/repo/de.nulide.findmydevice/en-US/icon.png",
+    "icon": "https://gitlab.com/fmd-foss/fmd-android/-/raw/ff4ab1b7ea9858bd53835cb14979249c883d5de9/FMD.svg",
     "categories": [
         "utilities"
     ],

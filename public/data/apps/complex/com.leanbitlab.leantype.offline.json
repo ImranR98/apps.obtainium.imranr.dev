@@ -1,0 +1,27 @@
+{
+    "configs": [
+        {
+            "id": "com.leanbitlab.leantype.offline",
+            "url": "https://github.com/LeanBitLab/LeanType",
+            "author": "LeanBitLab",
+            "name": "LeanType Offline",
+            "altLabel": "Offline",
+            "additionalSettings": "{\"includePrereleases\":false,\"apkFilterRegEx\":\"2-LeanType_(\\\\d+\\\\.\\\\d+\\\\.\\\\d+(\\\\-beta\\\\d+)?)-offline-release\\\\.apk$\"}"
+        },
+        {
+            "id": "com.leanbitlab.leantype.offline",
+            "url": "https://github.com/LeanBitLab/LeanType",
+            "author": "LeanBitLab",
+            "name": "LeanType Offline",
+            "altLabel": "Offline Lite (English-only)",
+            "additionalSettings": "{\"includePrereleases\":false,\"apkFilterRegEx\":\"2-LeanType_(\\\\d+\\\\.\\\\d+\\\\.\\\\d+(\\\\-beta\\\\d+)?)-offline-lite-release\\\\.apk$\"}"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/LeanBitLab/LeanType/1c5c4c425bbae21d2662b9f69915e05fde5a9f41/fastlane/metadata/android/en-US/images/icon.png",
+    "categories": [
+        "keyboard"
+    ],
+    "description": {
+        "en": "Open-source keyboard forked from HeliBoard with extra features and customization."
+    }
+}

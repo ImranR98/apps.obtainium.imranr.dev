@@ -1,0 +1,25 @@
+{
+    "configs": [
+        {
+            "id": "com.reecedunn.espeak",
+            "url": "https://github.com/espeak-ng/espeak-ng",
+            "author": "eSpeak NG",
+            "name": "eSpeak NG",
+            "altLabel": "built and signed by the original developer"
+        },
+        {
+            "id": "com.reecedunn.espeak",
+            "url": "https://f-droid.org/packages/com.reecedunn.espeak/",
+            "author": "eSpeak NG",
+            "name": "eSpeak NG",
+            "altLabel": "built and signed by F-Droid"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/espeak-ng/espeak-ng/437a660cda4ee9f91984ce67cb578a93cffa8770/android/icons/launcher.svg",
+    "categories": [
+        "text-to-speech"
+    ],
+    "description": {
+        "en": "eSpeak NG is an open source speech synthesizer that supports more than a hundred languages and accents."
+    }
+}

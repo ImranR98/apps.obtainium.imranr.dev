@@ -3,15 +3,24 @@
         {
             "id": "org.cryptomator",
             "url": "https://github.com/cryptomator/android",
-            "author": "cryptomator",
+            "author": "Skymatic GmbH",
             "name": "Cryptomator",
-            "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"(lite|fdroid)\",\"invertAPKFilter\":true,\"autoApkFilterByArch\":true,\"appName\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\"}"
+            "altLabel": "GitHub build",
+            "additionalSettings": "{\"apkFilterRegEx\":\"\\\\d_signed\\\\.apk$\"}"
+        },
+        {
+            "id": "org.cryptomator",
+            "url": "https://github.com/cryptomator/android",
+            "author": "Skymatic GmbH",
+            "name": "Cryptomator",
+            "altLabel": "IzzyOnDroid build",
+            "additionalSettings": "{\"apkFilterRegEx\":\"\\\\d_fdroid_signed\\\\.apk$\"}"
         }
     ],
-    "icon": "https://f-droid.org/repo/org.cryptomator.lite/en-US/icon_7xJFlQlRtgL84gUfd2p_havFrUXO36Gb7Y00E21HhaA=.png",
+    "icon": "https://apt.izzysoft.de/fdroid/repo/org.cryptomator/en-US/icon.png",
     "categories": [
-        "utilities",
-        "privacy_and_anonymity"
+        "privacy_and_anonymity",
+        "utilities"
     ],
     "description": {
         "en": "Cryptomator offers multi-platform transparent client-side encryption of your files in the cloud.",

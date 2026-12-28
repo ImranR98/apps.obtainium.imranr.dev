@@ -1,7 +1,7 @@
 {
     "config": {
         "id": "org.fdroid.fdroid",
-        "url": "https://f-droid.org/en/packages/org.fdroid.fdroid",
+        "url": "https://f-droid.org/packages/org.fdroid.fdroid/",
         "author": "F-Droid",
         "name": "F-Droid"
     },

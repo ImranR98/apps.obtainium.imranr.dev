@@ -1,0 +1,20 @@
+{
+    "configs": [
+        {
+            "id": "org.cryptomator.lite",
+            "url": "https://github.com/cryptomator/android",
+            "author": "Skymatic GmbH",
+            "name": "Cryptomator [F-Droid build]",
+            "additionalSettings": "{\"apkFilterRegEx\":\"\\\\d_lite_signed\\\\.apk$\"}"
+        }
+    ],
+    "icon": "https://f-droid.org/repo/org.cryptomator.lite/en-US/icon.png",
+    "categories": [
+        "privacy_and_anonymity",
+        "utilities"
+    ],
+    "description": {
+        "en": "Cryptomator Lite offers multi-platform transparent client-side encryption of your files in the cloud.",
+        "de": "Cryptomator Lite bietet eine plattformübergreifende, transparente, clientseitige Verschlüsselung Ihrer Dateien in der Cloud."
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "org.kde.kdeconnect_tp",
+        "url": "https://f-droid.org/packages/org.kde.kdeconnect_tp/",
+        "author": "KDE",
+        "name": "KDE Connect"
+    },
+    "icon": "https://invent.kde.org/network/kdeconnect-android/-/raw/b8daca41b0ed00f8344c4f2ed8f9e1393c8f1a6d/icon.svg",
+    "categories": [
+        "synchronisation"
+    ],
+    "description": {
+        "en": "Native Android port of the KDE Connect Qt app"
+    }
+}
