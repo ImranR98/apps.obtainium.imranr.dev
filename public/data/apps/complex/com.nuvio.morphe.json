@@ -1,0 +1,19 @@
+{
+    "configs": [
+        {
+            "id": "com.nuvio.morphe",
+            "name": "Nuvio (liongalahad • Android TV • Clone)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^nuvio-liongalahad-android-tv-clone-v.*\\\\.apk$\",\"includePrereleases\":true}"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/NuvioMedia/NuvioTV/dev/assets/nuviotv.png",
+    "categories": [
+        "media_frontends",
+        "video_player"
+    ],
+    "description": {
+        "en": "RVB-built Nuvio Android TV clone with a separate package ID."
+    }
+}

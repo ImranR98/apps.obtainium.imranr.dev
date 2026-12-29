@@ -6,6 +6,15 @@
             "author": "NuvioMedia",
             "name": "NuvioTV",
             "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":true,\"useLatestAssetDateAsReleaseDate\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"NuvioTV\",\"appAuthor\":\"NuvioMedia\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"Official Nuvio Android TV app. Free, open-source media app for Android TV.\",\"refreshBeforeDownload\":true}"
+        },
+        {
+            "id": "com.nuvio.tv",
+            "name": "RVB - Nuvio - liongalahad - Android TV - Beta",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^nuvio\\\\-liongalahad\\\\-android\\\\-tv-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "Nuvio - liongalahad - Android TV - Beta"
         }
     ],
     "icon": "https://raw.githubusercontent.com/NuvioMedia/NuvioTV/dev/assets/nuviotv.png",

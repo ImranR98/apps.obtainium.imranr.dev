@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "sbrowserx.com.sec.android.app.sbrowser",
+            "name": "Samsung Browser (SBrowserX)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^samsung-browser-sbrowserx-v.*\\\\.apk$\"}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "browser"
+    ],
+    "description": {
+        "en": "RVB-built Samsung Browser variant with a separate package ID and an explicit branded label."
+    }
+}
