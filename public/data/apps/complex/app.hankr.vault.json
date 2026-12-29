@@ -1,0 +1,20 @@
+{
+    "configs": [
+        {
+            "id": "app.hankr.vault",
+            "url": "https://hankr.app/download/",
+            "author": "PJ Tech",
+            "name": "Hankr",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{}",
+            "overrideSource": "HTML"
+        }
+    ],
+    "icon": "https://hankr.app/wp-content/themes/hankr/assets/apple-touch-icon.png",
+    "categories": [
+        "privacy_and_anonymity"
+    ],
+    "description": {
+        "en": "Private photo and video vault with decoy vaults and no account."
+    }
+}
