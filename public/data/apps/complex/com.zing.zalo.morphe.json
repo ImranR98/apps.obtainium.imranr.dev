@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.zing.zalo.morphe",
+            "name": "Zalo (zeldrisho • Clone)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^zalo-zeldrisho-clone-v.*\\\\.apk$\"}"
+        }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/D3QF_jSgL9vmGcZ4GwaaqoyIRi-KqXh10aeHkMNZyNO4PT2MoGqmfsW63u-4CLCNQ-BdCPbKofBg8V7Rh8wgWQ=s0-br30",
+    "categories": [
+        "messaging"
+    ],
+    "description": {
+        "en": "RVB-built Zalo clone with a separate package ID and an explicit branded label."
+    }
+}

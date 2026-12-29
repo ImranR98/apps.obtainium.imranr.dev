@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "org.ungoogled.android.apps.maps",
+            "name": "Google Maps (bearinmindcat • UnGoogled)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-maps-bearinmindcat-ungoogled-v.*\\\\.apk$\"}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "maps_and_navigation"
+    ],
+    "description": {
+        "en": "RVB-built Google Maps variants with separate package IDs, including UnGoogled and MicroG-specific builds."
+    }
+}

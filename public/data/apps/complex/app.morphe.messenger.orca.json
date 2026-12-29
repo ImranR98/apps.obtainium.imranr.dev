@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "app.morphe.messenger.orca",
+            "name": "Messenger (rushiranpise)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^messenger-rushiranpise-v.*\\\\.apk$\"}"
+        }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/ldcQMpP7OaVmglCF6kGas9cY_K0PsJzSSosx2saw9KF1m3RHaEXpH_9mwBWaYnkmctk=w480-h960",
+    "categories": [
+        "messaging"
+    ],
+    "description": {
+        "en": "RVB-built Messenger variant with a separate package ID and an explicit branded label."
+    }
+}
