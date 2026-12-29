@@ -6,6 +6,15 @@
             "author": "FiorenMas",
             "name": "Prime Video hoo-dles",
             "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"apkFilterRegEx\":\"^prime-video-arm64-v8a-hoo-dles\\\\.apk$\"}"
+        },
+        {
+            "id": "com.amazon.avod.thirdpartyclient",
+            "name": "RVB - Prime Video - hoodles",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^prime\\\\-video\\\\-hoodles-v.*\\\\.apk$\"}",
+            "altLabel": "Prime Video - hoodles"
         }
     ],
     "icon": "https://play-lh.googleusercontent.com/NnoDzfxkvlsAvU8jzoPeK8aaxbcU2sEH_btwgMQ2xI88_qtrNGQuf1vlFkxSiQODyKVFZ3-s71sU1MHyV-vc9Q=s0-br30",

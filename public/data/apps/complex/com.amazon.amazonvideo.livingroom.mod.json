@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.amazon.amazonvideo.livingroom.mod",
+            "name": "Prime Video (ajstrick81 • Android TV • Clone)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^prime-video-ajstrick81-android-tv-clone-v.*\\\\.apk$\"}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "video_player"
+    ],
+    "description": {
+        "en": "RVB-built Prime Video Android TV clone with a separate package ID."
+    }
+}

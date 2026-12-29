@@ -1,0 +1,20 @@
+{
+    "configs": [
+        {
+            "id": "com.amazon.amazonvideo.livingroom",
+            "name": "RVB - Prime Video - ajstrick81 - Android TV",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^prime\\\\-video\\\\-ajstrick81\\\\-android\\\\-tv-v.*\\\\.apk$\"}",
+            "altLabel": "Prime Video - ajstrick81 - Android TV"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "video_player"
+    ],
+    "description": {
+        "en": "RVB-built Prime Video Android TV build from the ajstrick81 patch set."
+    }
+}

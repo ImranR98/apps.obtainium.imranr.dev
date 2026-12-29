@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.netflix.ninja.clone",
+            "name": "Netflix (ajstrick81 • Android TV)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^netflix-ajstrick81-android-tv-v.*\\\\.apk$\"}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "video_player"
+    ],
+    "description": {
+        "en": "RVB-built Netflix Android TV variant with a separate package ID."
+    }
+}
