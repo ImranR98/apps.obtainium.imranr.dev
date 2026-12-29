@@ -1,0 +1,20 @@
+{
+    "configs": [
+        {
+            "id": "com.ss.android.ugc.tiktok.lite",
+            "name": "RVB - TikTok Lite - kurageno8156",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^tiktok\\\\-lite\\\\-kurageno8156-v.*\\\\.apk$\"}",
+            "altLabel": "TikTok Lite - kurageno8156"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "community_clients"
+    ],
+    "description": {
+        "en": "RVB-built TikTok Lite build from the kurageno8156 patch set."
+    }
+}

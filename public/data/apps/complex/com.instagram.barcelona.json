@@ -6,6 +6,15 @@
             "author": "FiorenMas",
             "name": "Threads Revanced",
             "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"apkFilterRegEx\":\"^threads-arm64-v8a-revanced\\\\.apk$\"}"
+        },
+        {
+            "id": "com.instagram.barcelona",
+            "name": "RVB - Threads - Chiggi",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^threads\\\\-chiggi-v.*\\\\.apk$\"}",
+            "altLabel": "Threads - Chiggi"
         }
     ],
     "icon": "https://play-lh.googleusercontent.com/6PzXaP0KaRU4DifAfsXKbWNVA3JPrP9uklvEh5EDhzPRdPfHV4tzszhAavQa4bq0YGdbnphBucz9vEUXiu1Ebg=s0-br30",
