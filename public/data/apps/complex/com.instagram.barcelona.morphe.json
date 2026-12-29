@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.instagram.barcelona.morphe",
+            "name": "Threads (chiggi • Clone)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^threads-chiggi-clone-v.*\\\\.apk$\"}"
+        }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/6PzXaP0KaRU4DifAfsXKbWNVA3JPrP9uklvEh5EDhzPRdPfHV4tzszhAavQa4bq0YGdbnphBucz9vEUXiu1Ebg=s0-br30",
+    "categories": [
+        "community_clients"
+    ],
+    "description": {
+        "en": "RVB-built Threads variants with separate package IDs and brand-specific release streams."
+    }
+}

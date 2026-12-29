@@ -29,6 +29,24 @@
             "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":false,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":true,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"messenger-arme\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Facebook Messenger\",\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\"}",
             "overrideSource": null,
             "altLabel": "stable (armeabi-v7a)"
+        },
+        {
+            "id": "com.facebook.orca",
+            "name": "RVB - Messenger - DeVanced",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^messenger\\\\-devanced-v.*\\\\.apk$\"}",
+            "altLabel": "Messenger - DeVanced"
+        },
+        {
+            "id": "com.facebook.orca",
+            "name": "RVB - Messenger - HushMessenger",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^messenger\\\\-hushmessenger-v.*\\\\.apk$\"}",
+            "altLabel": "Messenger - HushMessenger"
         }
     ],
     "icon": "https://play-lh.googleusercontent.com/ldcQMpP7OaVmglCF6kGas9cY_K0PsJzSSosx2saw9KF1m3RHaEXpH_9mwBWaYnkmctk=w480-h960",

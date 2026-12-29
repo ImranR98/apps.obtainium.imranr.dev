@@ -6,6 +6,60 @@
             "author": "FiorenMas",
             "name": "X Piko",
             "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"apkFilterRegEx\":\"^twitter-stable-piko\\\\.apk$\"}"
+        },
+        {
+            "id": "com.twitter.android",
+            "name": "RVB - Twitter - Piko - Stable",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^twitter\\\\-piko-v.*\\\\.apk$\"}",
+            "altLabel": "Twitter - Piko - Stable"
+        },
+        {
+            "id": "com.twitter.android",
+            "name": "RVB - Twitter - Piko - Material You - Stable",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^twitter\\\\-piko\\\\-material\\\\-you-v.*\\\\.apk$\"}",
+            "altLabel": "Twitter - Piko - Material You - Stable"
+        },
+        {
+            "id": "com.twitter.android",
+            "name": "RVB - Twitter - Piko - NewX - Stable",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^twitter\\\\-piko\\\\-newx-v.*\\\\.apk$\"}",
+            "altLabel": "Twitter - Piko - NewX - Stable"
+        },
+        {
+            "id": "com.twitter.android",
+            "name": "RVB - Twitter - Piko - Beta",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^twitter\\\\-piko-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "Twitter - Piko - Beta"
+        },
+        {
+            "id": "com.twitter.android",
+            "name": "RVB - Twitter - Piko - Material You - Beta",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^twitter\\\\-piko\\\\-material\\\\-you-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "Twitter - Piko - Material You - Beta"
+        },
+        {
+            "id": "com.twitter.android",
+            "name": "RVB - Twitter - Piko - NewX - Beta",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^twitter\\\\-piko\\\\-newx-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "Twitter - Piko - NewX - Beta"
         }
     ],
     "icon": "https://play-lh.googleusercontent.com/IsLsCD4eLC2CYvlkgTI6Z5TROj0BJIBgUF7BZ5eliTzyyTjqG_mbofeG4kw2s7oG_JZMSi5ErLz_qsDi169C8w=s0-br30",

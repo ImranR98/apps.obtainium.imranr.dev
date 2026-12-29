@@ -15,6 +15,60 @@
             "name": "Instagram Piko",
             "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"apkFilterRegEx\":\"^instagram-beta-arm64-v8a-piko\\\\.apk$\"}",
             "altLabel": "beta (arm64-v8a)"
+        },
+        {
+            "id": "com.instagram.android",
+            "name": "RVB - Instagram - Brosssh - Stable",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^instagram\\\\-brosssh-v.*\\\\.apk$\"}",
+            "altLabel": "Instagram - Brosssh - Stable"
+        },
+        {
+            "id": "com.instagram.android",
+            "name": "RVB - Instagram - Brosssh - Beta",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^instagram\\\\-brosssh-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "Instagram - Brosssh - Beta"
+        },
+        {
+            "id": "com.instagram.android",
+            "name": "RVB - Instagram - HushGram",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^instagram\\\\-hushgram-v.*\\\\.apk$\"}",
+            "altLabel": "Instagram - HushGram"
+        },
+        {
+            "id": "com.instagram.android",
+            "name": "RVB - Instagram - Instafel",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^instagram\\\\-instafel-v.*\\\\.apk$\"}",
+            "altLabel": "Instagram - Instafel"
+        },
+        {
+            "id": "com.instagram.android",
+            "name": "RVB - Instagram - Piko - Stable",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^instagram\\\\-piko-v.*\\\\.apk$\"}",
+            "altLabel": "Instagram - Piko - Stable"
+        },
+        {
+            "id": "com.instagram.android",
+            "name": "RVB - Instagram - Piko - Beta",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^instagram\\\\-piko-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "Instagram - Piko - Beta"
         }
     ],
     "icon": "https://play-lh.googleusercontent.com/VRMWkE5p3CkWhJs6nv-9ZsLAs1QOg5ob1_3qg-rckwYW7yp1fMrYZqnEFpk0IoVP4LM=s96",

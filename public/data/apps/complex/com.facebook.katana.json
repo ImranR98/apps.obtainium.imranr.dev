@@ -19,6 +19,51 @@
             "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":false,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":true,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"facebook-arm64-v8a-b\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"Facebook Beta\",\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\"}",
             "overrideSource": null,
             "altLabel": "beta (arm64-v8a)"
+        },
+        {
+            "id": "com.facebook.katana",
+            "name": "RVB - Facebook - Froggo",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^facebook\\\\-froggo-v.*\\\\.apk$\"}",
+            "altLabel": "Facebook - Froggo"
+        },
+        {
+            "id": "com.facebook.katana",
+            "name": "RVB - Facebook - andrewliang25",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^facebook\\\\-andrewliang25-v.*\\\\.apk$\"}",
+            "altLabel": "Facebook - andrewliang25"
+        },
+        {
+            "id": "com.facebook.katana",
+            "name": "RVB - Facebook - HushFacebook",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^facebook\\\\-hushfacebook-v.*\\\\.apk$\"}",
+            "altLabel": "Facebook - HushFacebook"
+        },
+        {
+            "id": "com.facebook.katana",
+            "name": "RVB - Facebook - HushFacebook - Material You",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^facebook\\\\-hushfacebook\\\\-material\\\\-you-v.*\\\\.apk$\"}",
+            "altLabel": "Facebook - HushFacebook - Material You"
+        },
+        {
+            "id": "com.facebook.katana",
+            "name": "RVB - Facebook - DeVanced",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^facebook\\\\-devanced-v.*\\\\.apk$\"}",
+            "altLabel": "Facebook - DeVanced"
         }
     ],
     "icon": "https://play-lh.googleusercontent.com/KCMTYuiTrKom4Vyf0G4foetVOwhKWzNbHWumV73IXexAIy5TTgZipL52WTt8ICL-oIo=s96",

@@ -6,6 +6,33 @@
             "author": "FiorenMas",
             "name": "TikTok Revanced",
             "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"apkFilterRegEx\":\"^tiktok-revanced\\\\.apk$\"}"
+        },
+        {
+            "id": "com.zhiliaoapp.musically",
+            "name": "RVB - TikTok - HushFeed",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^tiktok\\\\-hushfeed-v.*\\\\.apk$\"}",
+            "altLabel": "TikTok - HushFeed"
+        },
+        {
+            "id": "com.zhiliaoapp.musically",
+            "name": "RVB - TikTok - HxReborn",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^tiktok\\\\-hxreborn-v.*\\\\.apk$\"}",
+            "altLabel": "TikTok - HxReborn"
+        },
+        {
+            "id": "com.zhiliaoapp.musically",
+            "name": "RVB - TikTok - IcySymmetra",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^tiktok\\\\-icysymmetra-v.*\\\\.apk$\"}",
+            "altLabel": "TikTok - IcySymmetra"
         }
     ],
     "icon": "https://play-lh.googleusercontent.com/2o7iuqPe-0msP3DvNhzoOgNo4eZ6GkL_RtGVeKyBn5UBQAW5cw-GW5V3wDOHB1yTQuqWzrFLFOv2u4_5ea1uhg=s0-br30",

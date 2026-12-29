@@ -1,0 +1,20 @@
+{
+    "configs": [
+        {
+            "id": "com.zhiliaoapp.musically.go",
+            "name": "RVB - TikTok Lite - HushFeed",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^tiktok\\\\-lite\\\\-hushfeed-v.*\\\\.apk$\"}",
+            "altLabel": "TikTok Lite - HushFeed"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "community_clients"
+    ],
+    "description": {
+        "en": "RVB-built TikTok Lite build from the HushFeed patch set."
+    }
+}

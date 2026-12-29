@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.twitter.android.larry",
+            "name": "Twitter (larry)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^twitter-larry-v.*\\\\.apk$\"}"
+        }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/IsLsCD4eLC2CYvlkgTI6Z5TROj0BJIBgUF7BZ5eliTzyyTjqG_mbofeG4kw2s7oG_JZMSi5ErLz_qsDi169C8w=s0-br30",
+    "categories": [
+        "community_clients"
+    ],
+    "description": {
+        "en": "RVB-built Twitter variant with a separate package ID and an explicit branded label."
+    }
+}
