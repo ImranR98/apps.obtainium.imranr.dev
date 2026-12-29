@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.ss.android.ugc.trill",
+            "name": "TikTok (kveld9 • Asia)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^tiktok-kveld9-asia-v.*\\\\.apk$\"}"
+        }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/2o7iuqPe-0msP3DvNhzoOgNo4eZ6GkL_RtGVeKyBn5UBQAW5cw-GW5V3wDOHB1yTQuqWzrFLFOv2u4_5ea1uhg=s0-br30",
+    "categories": [
+        "community_clients"
+    ],
+    "description": {
+        "en": "RVB-built TikTok Asia variant with a separate package ID and an explicit branded label."
+    }
+}

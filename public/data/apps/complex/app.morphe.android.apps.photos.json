@@ -1,0 +1,75 @@
+{
+    "configs": [
+        {
+            "id": "app.morphe.android.apps.photos",
+            "name": "Google Photos (rushiranpise)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-photos-rushiranpise-v.*\\\\.apk$\"}",
+            "altLabel": "rushiranpise • Stable"
+        },
+        {
+            "id": "app.morphe.android.apps.photos",
+            "name": "Google Photos (DeVanced)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-photos-devanced-v.*\\\\.apk$\"}",
+            "altLabel": "DeVanced • Stable"
+        },
+        {
+            "id": "app.morphe.android.apps.photos",
+            "name": "Google Photos (kasimeka)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-photos-kasimeka-v.*\\\\.apk$\"}",
+            "altLabel": "kasimeka • Stable"
+        },
+        {
+            "id": "app.morphe.android.apps.photos",
+            "name": "Google Photos (AkashSriram • Unclone)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-photos-akashsriram-unclone-v.*\\\\.apk$\"}",
+            "altLabel": "AkashSriram • Unclone • Stable"
+        },
+        {
+            "id": "app.morphe.android.apps.photos",
+            "name": "Google Photos (AkashSriram)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-photos-akashsriram-v.*\\\\.apk$\"}",
+            "altLabel": "AkashSriram • Stable"
+        },
+        {
+            "id": "app.morphe.android.apps.photos",
+            "name": "Google Photos (AkashSriram • Unclone)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-photos-akashsriram-unclone-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "AkashSriram • Unclone • Beta"
+        },
+        {
+            "id": "app.morphe.android.apps.photos",
+            "name": "Google Photos (AkashSriram)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-photos-akashsriram-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "AkashSriram • Beta"
+        },
+        {
+            "id": "app.morphe.android.apps.photos",
+            "name": "Google Photos (DeVanced)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-photos-devanced-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "DeVanced • Beta"
+        }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/kErBTF4VcGwhtKbCr80Bs2R1lNZiYkHbKcf1i3ZF6dg_5LqDAlCI4wU-nzwvo7PAbxeBXM_tv1hc11gr4aIIW-Q=s0-br30",
+    "categories": [
+        "image_viewer_and_gallery"
+    ],
+    "description": {
+        "en": "RVB-built Google Photos variants with separate package IDs and brand-specific release streams."
+    }
+}

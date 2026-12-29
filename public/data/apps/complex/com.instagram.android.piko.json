@@ -1,0 +1,27 @@
+{
+    "configs": [
+        {
+            "id": "com.instagram.android.piko",
+            "name": "Instagram (Piko • Clone)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^instagram-piko-clone-v.*\\\\.apk$\"}",
+            "altLabel": "Piko • Clone • Stable"
+        },
+        {
+            "id": "com.instagram.android.piko",
+            "name": "Instagram (Piko • Clone)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^instagram-piko-clone-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "Piko • Clone • Beta"
+        }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/VRMWkE5p3CkWhJs6nv-9ZsLAs1QOg5ob1_3qg-rckwYW7yp1fMrYZqnEFpk0IoVP4LM=s96",
+    "categories": [
+        "community_clients"
+    ],
+    "description": {
+        "en": "RVB-built Instagram variants with separate package IDs and brand-specific release streams."
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.google.android.dialer.morphe",
+            "name": "Google Phone (balu100)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-phone-balu100-v.*\\\\.apk$\"}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "dialer"
+    ],
+    "description": {
+        "en": "RVB-built Google Phone dialer variant with a separate package ID and an explicit branded label."
+    }
+}
