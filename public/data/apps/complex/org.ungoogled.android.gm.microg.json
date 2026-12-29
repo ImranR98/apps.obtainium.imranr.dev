@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "org.ungoogled.android.gm.microg",
+            "name": "Gmail (bearinmindcat • Clone)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^gmail-bearinmindcat-clone-v.*\\\\.apk$\"}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "email_clients"
+    ],
+    "description": {
+        "en": "RVB-built Gmail clone with a separate package ID and an explicit branded label."
+    }
+}

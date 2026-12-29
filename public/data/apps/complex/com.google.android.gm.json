@@ -1,0 +1,20 @@
+{
+    "configs": [
+        {
+            "id": "com.google.android.gm",
+            "name": "RVB - Gmail - bearinmindcat",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^gmail\\\\-bearinmindcat-v.*\\\\.apk$\"}",
+            "altLabel": "Gmail - bearinmindcat"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "email_clients"
+    ],
+    "description": {
+        "en": "RVB-built Gmail build from the bearinmindcat patch set."
+    }
+}

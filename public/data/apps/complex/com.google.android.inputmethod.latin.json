@@ -1,0 +1,29 @@
+{
+    "configs": [
+        {
+            "id": "com.google.android.inputmethod.latin",
+            "name": "RVB - Google Keyboard - jasonwu1994 - Stable",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google\\\\-keyboard\\\\-jasonwu1994-v.*\\\\.apk$\"}",
+            "altLabel": "Google Keyboard - jasonwu1994 - Stable"
+        },
+        {
+            "id": "com.google.android.inputmethod.latin",
+            "name": "RVB - Google Keyboard - jasonwu1994 - Beta",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google\\\\-keyboard\\\\-jasonwu1994-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "Google Keyboard - jasonwu1994 - Beta"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "keyboard"
+    ],
+    "description": {
+        "en": "RVB-built Google Keyboard builds from the jasonwu1994 patch set."
+    }
+}

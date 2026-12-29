@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.google.android.apps.magazines.morphe",
+            "name": "Google News (docbt)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-news-docbt-v.*\\\\.apk$\"}"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "rss_readers"
+    ],
+    "description": {
+        "en": "RVB-built Google News variant with a separate package ID and an explicit branded label."
+    }
+}

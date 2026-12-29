@@ -1,0 +1,27 @@
+{
+    "configs": [
+        {
+            "id": "dev.jason.com.google.android.inputmethod.latin",
+            "name": "Google Keyboard (jasonwu1994 • Clone)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-keyboard-jasonwu1994-clone-v.*\\\\.apk$\"}",
+            "altLabel": "jasonwu1994 • Clone • Stable"
+        },
+        {
+            "id": "dev.jason.com.google.android.inputmethod.latin",
+            "name": "Google Keyboard (jasonwu1994 • Clone)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-keyboard-jasonwu1994-clone-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "jasonwu1994 • Clone • Beta"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "keyboard"
+    ],
+    "description": {
+        "en": "RVB-built Google Keyboard clone with a separate package ID and an explicit branded label."
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "configs": [
+        {
+            "id": "com.google.android.apps.photos",
+            "name": "RVB - Google Photos - k4z3x0r",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google\\\\-photos\\\\-k4z3x0r-v.*\\\\.apk$\"}",
+            "altLabel": "Google Photos - k4z3x0r"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "image_viewer_and_gallery"
+    ],
+    "description": {
+        "en": "RVB-built Google Photos build from the k4z3x0r patch set."
+    }
+}

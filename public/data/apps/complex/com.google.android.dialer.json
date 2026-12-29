@@ -1,0 +1,29 @@
+{
+    "configs": [
+        {
+            "id": "com.google.android.dialer",
+            "name": "RVB - Google Phone - Hooman",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google\\\\-phone\\\\-hooman-v.*\\\\.apk$\"}",
+            "altLabel": "Google Phone - Hooman"
+        },
+        {
+            "id": "com.google.android.dialer",
+            "name": "RVB - Google Phone - balu100 - Original package",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-phone-balu100-v241\\\\..*\\\\.apk$\"}",
+            "altLabel": "Google Phone - balu100 - Original package"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "dialer"
+    ],
+    "description": {
+        "en": "RVB-built Google Phone build from the Hooman patch set."
+    }
+}
