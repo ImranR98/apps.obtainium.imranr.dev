@@ -1,0 +1,43 @@
+{
+    "configs": [
+        {
+            "id": "app.morphe.android.apps.youtube.music",
+            "name": "YouTube Music (Morphe)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-music-morphe-v.*\\\\.apk$\"}",
+            "altLabel": "Morphe • Stable"
+        },
+        {
+            "id": "app.morphe.android.apps.youtube.music",
+            "name": "YouTube Music (Morphe • Experimental)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-music-morphe-experimental-v.*\\\\.apk$\"}",
+            "altLabel": "Morphe • Experimental • Stable"
+        },
+        {
+            "id": "app.morphe.android.apps.youtube.music",
+            "name": "YouTube Music (Morphe)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-music-morphe-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "Morphe • Beta"
+        },
+        {
+            "id": "app.morphe.android.apps.youtube.music",
+            "name": "YouTube Music (Morphe • Experimental)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-music-morphe-experimental-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "Morphe • Experimental • Beta"
+        }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/MyptZXmcCyF59phIWPsNCfHq6zSO_ojEdw_4rMYYWPOGdikSjqeOXcoszBZ053VYpINe5K7ZR9KV1nkFWgxdOw=s0-br30",
+    "categories": [
+        "music"
+    ],
+    "description": {
+        "en": "RVB-built YouTube Music variants with separate package IDs and brand-specific release streams."
+    }
+}

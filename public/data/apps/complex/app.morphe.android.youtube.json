@@ -6,6 +6,60 @@
             "author": "FiorenMas",
             "name": "YouTube Morphe",
             "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"sortMethodChoice\":\"date\",\"useLatestAssetDateAsReleaseDate\":true,\"releaseTitleAsVersion\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":false,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"^youtube-(?!(?:music|beta|lite)-).+-morphe(?:\\\\.apk)?$\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":true,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"refreshBeforeDownload\":false,\"includeZips\":false,\"zippedApkFilterRegEx\":\"\",\"includeTarballs\":false,\"tarballedApkFilterRegEx\":\"\"}"
+        },
+        {
+            "id": "app.morphe.android.youtube",
+            "name": "RVB - YouTube - Morphe - Stable",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube\\\\-morphe-v.*\\\\.apk$\"}",
+            "altLabel": "YouTube - Morphe - Stable"
+        },
+        {
+            "id": "app.morphe.android.youtube",
+            "name": "RVB - YouTube - Morphe - Mocha Theme",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube\\\\-morphe\\\\-mocha\\\\-theme-v.*\\\\.apk$\"}",
+            "altLabel": "YouTube - Morphe - Mocha Theme"
+        },
+        {
+            "id": "app.morphe.android.youtube",
+            "name": "RVB - YouTube - Morphe - Nord Theme",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube\\\\-morphe\\\\-nord\\\\-theme-v.*\\\\.apk$\"}",
+            "altLabel": "YouTube - Morphe - Nord Theme"
+        },
+        {
+            "id": "app.morphe.android.youtube",
+            "name": "RVB - YouTube - Morphe - Experimental - Stable",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube\\\\-morphe\\\\-experimental-v.*\\\\.apk$\"}",
+            "altLabel": "YouTube - Morphe - Experimental - Stable"
+        },
+        {
+            "id": "app.morphe.android.youtube",
+            "name": "RVB - YouTube - Morphe - Beta",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube\\\\-morphe-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "YouTube - Morphe - Beta"
+        },
+        {
+            "id": "app.morphe.android.youtube",
+            "name": "RVB - YouTube - Morphe - Experimental - Beta",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube\\\\-morphe\\\\-experimental-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "YouTube - Morphe - Experimental - Beta"
         }
     ],
     "icon": "https://raw.githubusercontent.com/MorpheApp/morphe-patches/refs/heads/main/patches-bundle.png",

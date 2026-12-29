@@ -1,0 +1,18 @@
+{
+    "configs": [
+        {
+            "id": "com.google.android.apps.photos.x0r",
+            "name": "Google Photos (k4z3x0r • Clone)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google-photos-k4z3x0r-clone-v.*\\\\.apk$\"}"
+        }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/kErBTF4VcGwhtKbCr80Bs2R1lNZiYkHbKcf1i3ZF6dg_5LqDAlCI4wU-nzwvo7PAbxeBXM_tv1hc11gr4aIIW-Q=s0-br30",
+    "categories": [
+        "image_viewer_and_gallery"
+    ],
+    "description": {
+        "en": "RVB-built Google Photos variants with separate package IDs and brand-specific release streams."
+    }
+}

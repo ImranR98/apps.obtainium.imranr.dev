@@ -1,0 +1,51 @@
+{
+    "configs": [
+        {
+            "id": "anddea.youtube",
+            "name": "YouTube (lavinhoque33)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-lavinhoque33-v.*\\\\.apk$\"}",
+            "altLabel": "lavinhoque33 • Stable"
+        },
+        {
+            "id": "anddea.youtube",
+            "name": "YouTube (anddea)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-anddea-v.*\\\\.apk$\"}",
+            "altLabel": "anddea • Stable"
+        },
+        {
+            "id": "anddea.youtube",
+            "name": "YouTube (anddea • Mocha Theme)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-anddea-mocha-theme-v.*\\\\.apk$\"}",
+            "altLabel": "anddea • Mocha Theme • Stable"
+        },
+        {
+            "id": "anddea.youtube",
+            "name": "YouTube (anddea • Nord Theme)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-anddea-nord-theme-v.*\\\\.apk$\"}",
+            "altLabel": "anddea • Nord Theme • Stable"
+        },
+        {
+            "id": "anddea.youtube",
+            "name": "YouTube (anddea)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-anddea-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "anddea • Beta"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "community_clients"
+    ],
+    "description": {
+        "en": "RVB-built YouTube variants with separate package IDs and brand-specific release streams."
+    }
+}

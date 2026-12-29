@@ -1,0 +1,20 @@
+{
+    "configs": [
+        {
+            "id": "com.google.android.apps.maps",
+            "name": "RVB - Google Maps - bearinmindcat",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "preferredApkIndex": 0,
+            "additionalSettings": "{\"apkFilterRegEx\":\"^google\\\\-maps\\\\-bearinmindcat-v.*\\\\.apk$\"}",
+            "altLabel": "Google Maps - bearinmindcat"
+        }
+    ],
+    "icon": null,
+    "categories": [
+        "maps_and_navigation"
+    ],
+    "description": {
+        "en": "RVB-built Google Maps build from the bearinmindcat patch set."
+    }
+}

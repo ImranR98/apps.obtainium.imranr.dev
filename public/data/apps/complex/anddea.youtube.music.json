@@ -1,0 +1,51 @@
+{
+    "configs": [
+        {
+            "id": "anddea.youtube.music",
+            "name": "YouTube Music (lavinhoque33)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-music-lavinhoque33-v.*\\\\.apk$\"}",
+            "altLabel": "lavinhoque33 • Stable"
+        },
+        {
+            "id": "anddea.youtube.music",
+            "name": "YouTube Music (anddea)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-music-anddea-v.*\\\\.apk$\"}",
+            "altLabel": "anddea • Stable"
+        },
+        {
+            "id": "anddea.youtube.music",
+            "name": "YouTube Music (anddea • Mocha Theme)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-music-anddea-mocha-theme-v.*\\\\.apk$\"}",
+            "altLabel": "anddea • Mocha Theme • Stable"
+        },
+        {
+            "id": "anddea.youtube.music",
+            "name": "YouTube Music (anddea • Nord Theme)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-music-anddea-nord-theme-v.*\\\\.apk$\"}",
+            "altLabel": "anddea • Nord Theme • Stable"
+        },
+        {
+            "id": "anddea.youtube.music",
+            "name": "YouTube Music (anddea)",
+            "author": "nullcpy",
+            "url": "https://github.com/nullcpy/rvb",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^youtube-music-anddea-v.*\\\\.apk$\",\"includePrereleases\":true}",
+            "altLabel": "anddea • Beta"
+        }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/MyptZXmcCyF59phIWPsNCfHq6zSO_ojEdw_4rMYYWPOGdikSjqeOXcoszBZ053VYpINe5K7ZR9KV1nkFWgxdOw=s0-br30",
+    "categories": [
+        "music"
+    ],
+    "description": {
+        "en": "RVB-built YouTube Music variants with separate package IDs and brand-specific release streams."
+    }
+}
