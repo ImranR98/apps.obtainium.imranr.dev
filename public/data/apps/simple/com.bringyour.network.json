@@ -11,6 +11,6 @@
         "utilities"
     ],
     "description": {
-        "en": "An encrypted proxy network app that exits through members' residential connections instead of datacenter IP ranges. No logs, and audited by Cure53."
+        "en": "Decentralized VPN whose traffic exits through providers run by the community. No traffic logs: we never record the sites you visit, what you send or your DNS queries."
     }
 }
