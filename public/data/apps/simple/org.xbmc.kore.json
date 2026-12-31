@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "org.xbmc.kore",
+        "url": "https://f-droid.org/packages/org.xbmc.kore/",
+        "author": "Kodi Foundation",
+        "name": "Kore"
+    },
+    "icon": "https://f-droid.org/repo/org.xbmc.kore/en-US/icon.png",
+    "categories": [
+        "utilities"
+    ],
+    "description": {
+        "en": "Official Remote for Kodi"
+    }
+}

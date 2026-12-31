@@ -1,0 +1,17 @@
+{
+    "config": {
+        "id": "proton.android.pass.fdroid",
+        "url": "https://f-droid.org/packages/proton.android.pass.fdroid/",
+        "author": "Proton AG",
+        "name": "Proton Pass [F-Droid build]"
+    },
+    "apkVerificationLocation": null,
+    "icon": "https://raw.githubusercontent.com/protonpass/android-pass/ef25b770ea6816dc190d9136994898690be383ca/.idea/icon.svg",
+    "categories": [
+        "password_and_authentication"
+    ],
+    "description": {
+        "en": "Proton Pass is an end-to-end encrypted password manager that protects your online identity.",
+        "de": "Proton Pass ist ein Ende-zu-Ende verschlüsselter Passwortmanager."
+    }
+}

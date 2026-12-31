@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "com.aliucord.manager",
+        "url": "https://github.com/Aliucord/Manager",
+        "author": "Aliucord (rushiiMachine et al.)",
+        "name": "Aliucord Manager"
+    },
+    "icon": "https://avatars.githubusercontent.com/u/78881422",
+    "categories": [
+        "downloader_and_manager"
+    ],
+    "description": {
+        "en": "The new way to install Aliucord – in a user-friendly way"
+    }
+}

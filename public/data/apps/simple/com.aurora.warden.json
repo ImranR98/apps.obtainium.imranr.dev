@@ -1,0 +1,18 @@
+{
+    "config": {
+        "id": "com.aurora.warden",
+        "url": "https://gitlab.com/AuroraOSS/AppWarden",
+        "author": "Aurora OSS",
+        "name": "App Warden"
+    },
+    "apkVerificationLocation": "https://auroraoss.com/aurora-store",
+    "icon": "https://gitlab.com/uploads/-/system/project/avatar/18645286/ic_launcher-playstore.png",
+    "categories": [
+        "miscellaneous",
+        "system",
+        "utilities"
+    ],
+    "description": {
+        "en": "FLOSS app management utility"
+    }
+}

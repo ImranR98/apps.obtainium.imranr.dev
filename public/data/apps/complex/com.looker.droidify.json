@@ -1,0 +1,25 @@
+{
+    "configs": [
+        {
+            "id": "com.looker.droidify",
+            "url": "https://github.com/Droid-ify/client",
+            "author": "Iamlooker",
+            "name": "Droid-ify",
+            "altLabel": "built and signed by the original developer"
+        },
+        {
+            "id": "com.looker.droidify",
+            "url": "https://f-droid.org/packages/com.looker.droidify/",
+            "author": "Iamlooker",
+            "name": "Droid-ify",
+            "altLabel": "built and signed by F-Droid"
+        }
+    ],
+    "icon": "https://codeberg.org/droidify/client/raw/commit/cbe5b93d13e48e71267bbf7775fb33c60c75c194/app/src/main/ic_launcher-playstore.png",
+    "categories": [
+        "downloader_and_manager"
+    ],
+    "description": {
+        "en": "Clutterfree F-Droid client"
+    }
+}

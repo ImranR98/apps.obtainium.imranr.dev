@@ -1,0 +1,15 @@
+{
+    "config": {
+        "id": "tech.techlore.plexus",
+        "url": "https://github.com/techlore/Plexus-app",
+        "author": "Techlore",
+        "name": "Plexus"
+    },
+    "icon": "https://f-droid.org/repo/tech.techlore.plexus/en-US/icon.png",
+    "categories": [
+        "miscellaneous"
+    ],
+    "description": {
+        "en": "Remove the fear of Android app compatibility on de-Googled devices."
+    }
+}

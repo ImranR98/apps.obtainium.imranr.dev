@@ -1,0 +1,25 @@
+{
+    "configs": [
+        {
+            "id": "com.dp.logcatapp",
+            "url": "https://github.com/darshanparajuli/LogcatReader",
+            "author": "Darshan Parajuli",
+            "name": "Logcat Reader",
+            "altLabel": "built and signed by the original developer"
+        },
+        {
+            "id": "com.dp.logcatapp",
+            "url": "https://f-droid.org/packages/com.dp.logcatapp/",
+            "author": "Darshan Parajuli",
+            "name": "Logcat Reader",
+            "altLabel": "built and signed by F-Droid"
+        }
+    ],
+    "icon": "https://play-lh.googleusercontent.com/cfTDzohxSqn5fVHR0nj2PzFlWUmfHZfL6907_9tTd30Hoh6Qi50WBus_S7v0-HzsHy3cD-PjWhMTqeAuwMWPfA=s0?imgmax=0",
+    "categories": [
+        "utilities"
+    ],
+    "description": {
+        "en": "A simple app for viewing logcat logs on an Android device."
+    }
+}
