@@ -1,0 +1,25 @@
+{
+    "configs": [
+        {
+            "id": "io.github.muntashirakon.unapkm",
+            "url": "https://github.com/MuntashirAkon/unapkm-android",
+            "author": "Muntashir Al-Islam",
+            "name": "UnApkm Android",
+            "altLabel": "built and signed by the original developer"
+        },
+        {
+            "id": "io.github.muntashirakon.unapkm",
+            "url": "https://f-droid.org/packages/io.github.muntashirakon.unapkm/",
+            "author": "Muntashir Al-Islam",
+            "name": "UnApkm Android",
+            "altLabel": "built and signed by F-Droid"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/MuntashirAkon/unapkm-android/3deb269be863d317aa565f87bb0b427f152ca815/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "categories": [
+        "utilities"
+    ],
+    "description": {
+        "en": "Decrypt APKM files from APKMirror.com (pre-2021) and save them as APKS."
+    }
+}
