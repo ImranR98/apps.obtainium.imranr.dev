@@ -1,0 +1,10 @@
+{
+  "id": "com.evanspeng.musegadgeteverywhere",
+  "url": "https://github.com/EvansPeng/muse-gadget-everywhere",
+  "author": "EvansPeng",
+  "name": "Muse Gadget Everywhere",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Turn the Android you already own into a gadget for Muse, Meta's personal assistant."
+}
