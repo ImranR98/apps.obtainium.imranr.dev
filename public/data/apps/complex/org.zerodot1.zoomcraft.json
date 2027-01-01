@@ -1,0 +1,20 @@
+{
+    "configs": [
+        {
+            "id": "org.zerodot1.zoomcraft",
+            "url": "https://github.com/ZeroDot1/ZoomCraft",
+            "author": "ZeroDot1",
+            "name": "ZoomCraft",
+            "additionalSettings": "{\"apkFilterRegEx\":\"^ZoomCraft\\\\.apk$\"}"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/ZeroDot1/ZoomCraft/main/fastlane/metadata/android/en-US/images/icon.png",
+    "categories": [
+        "camera",
+        "utilities"
+    ],
+    "description": {
+        "en": "ZoomCraft is a free, open-source camera magnifier and reading aid for people with low vision. Enlarge print, freeze and save an image, adjust contrast and color filters, and customize control sizes. Optional local sharing supports viewing on a larger screen. Magnification works offline.",
+        "de": "ZoomCraft ist eine kostenlose Open-Source-Lupe und Lesehilfe für Menschen mit Sehbehinderungen. Die App vergrößert Schrift, ermöglicht Standbilder und bietet anpassbare Kontraste, Farbfilter und Bedienelemente. Optional lässt sich das Kamerabild auf einem größeren Bildschirm betrachten."
+    }
+}
