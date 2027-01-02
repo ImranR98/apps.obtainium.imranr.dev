@@ -8,7 +8,7 @@
             "preferredApkIndex": 0,
             "overrideSource": "HTML",
             "altLabel": "正式版",
-            "additionalSettings": "{\"customLinkFilterRegex\":\"apk\\\\/\\\\d+\\\\/?$\"}"
+            "additionalSettings": "{\"customLinkFilterRegex\":\"apk\\\\/\\\\d+\\\\/?(?=[\\\"'])\"}"
         },
         {
             "id": "bin.mt.plus",
@@ -18,7 +18,7 @@
             "preferredApkIndex": 0,
             "overrideSource": "HTML",
             "altLabel": "正式版 TargetSdk28",
-            "additionalSettings": "{\"customLinkFilterRegex\":\"apk\\\\/\\\\d+\\\\/target28\\\\/?$\"}"
+            "additionalSettings": "{\"customLinkFilterRegex\":\"apk\\\\/\\\\d+\\\\/target28\\\\/?(?=[\\\"'])\"}"
         }
     ],
     "icon": "https://mt.cc/logo.png",
