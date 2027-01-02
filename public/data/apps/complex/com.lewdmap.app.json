@@ -1,0 +1,20 @@
+{
+    "configs": [
+        {
+            "id": "com.lewdmap.app",
+            "url": "https://api.lewdmap.com/dl/idx_obtainium/lewdmap.apk",
+            "author": "LewdMap",
+            "name": "LewdMap",
+            "overrideSource": "DirectAPKLink"
+        }
+    ],
+    "icon": "https://lewdmap.com/app-icon-192.d63418a2.png",
+    "categories": [
+        "anime_and_manga",
+        "other"
+    ],
+    "description": {
+        "en": "Free 18+ adult site directory and reader hub organized by category and language (comics, doujinshi, hentai anime, galleries, and video).",
+        "zh": "免费 18+ 成人与二次元站点目录，按分类与语言整理，无需注册即可直达漫画、里番、图库与视频站点。"
+    }
+}
