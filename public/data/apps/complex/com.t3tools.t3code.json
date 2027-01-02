@@ -1,0 +1,28 @@
+{
+    "configs": [
+        {
+            "id": "com.t3tools.t3code",
+            "url": "https://github.com/pingdotgg/t3code",
+            "author": "pingdotgg",
+            "name": "T3 Code",
+            "altLabel": "Standard (Nightly)",
+            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Nightly\",\"sortMethodChoice\":\"date\",\"useLatestAssetDateAsReleaseDate\":true,\"apkFilterRegEx\":\"^t3code-android-internal-.*\\\\.apk$\",\"autoApkFilterByArch\":false,\"versionDetection\":false,\"installedVersionMatch\":\"off\",\"refreshBeforeDownload\":true}"
+        },
+        {
+            "id": "com.t3tools.nitrotrial",
+            "url": "https://github.com/pingdotgg/t3code",
+            "author": "pingdotgg",
+            "name": "T3 Code Nitro",
+            "altLabel": "Nitro (Nightly)",
+            "additionalSettings": "{\"includePrereleases\":true,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"Nightly\",\"sortMethodChoice\":\"date\",\"useLatestAssetDateAsReleaseDate\":true,\"apkFilterRegEx\":\"^t3code-nitro-android-.*\\\\.apk$\",\"autoApkFilterByArch\":false,\"versionExtractionRegEx\":\"\\\\.(\\\\d+)$\",\"matchGroupToUse\":\"$1\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":true,\"installedVersionMatch\":\"code\",\"refreshBeforeDownload\":true}"
+        }
+    ],
+    "icon": "https://raw.githubusercontent.com/pingdotgg/t3code/main/apps/web/public/icon-512x512.png",
+    "categories": [
+        "research_and_development",
+        "utilities"
+    ],
+    "description": {
+        "en": "Mobile companion app for T3 Code, an open-source workspace for running and orchestrating AI coding agents across projects and machines."
+    }
+}
