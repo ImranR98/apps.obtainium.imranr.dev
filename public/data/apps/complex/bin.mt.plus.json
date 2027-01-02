@@ -2,26 +2,26 @@
     "configs": [
         {
             "id": "bin.mt.plus",
-            "url": "https://mt2.cn/download/",
-            "author": "mt2.cn",
+            "url": "https://mt.cc/download/",
+            "author": "南京州游网络科技有限公司",
             "name": "MT Manager",
             "preferredApkIndex": 0,
             "overrideSource": "HTML",
-            "altLabel": "normal",
-            "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"defaultPseudoVersioningMethod\":\"APKLinkHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"[0-9]+\\\\.[0-9]+\\\\.[0-9]+\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"supportFixedAPKURL\":false}"
+            "altLabel": "正式版",
+            "additionalSettings": "{\"customLinkFilterRegex\":\"apk\\\\/\\\\d+\\\\/?$\"}"
         },
         {
             "id": "bin.mt.plus",
-            "url": "https://mt2.cn/download/",
-            "author": "mt2.cn",
+            "url": "https://mt.cc/download/",
+            "author": "南京州游网络科技有限公司",
             "name": "MT Manager",
             "preferredApkIndex": 0,
             "overrideSource": "HTML",
-            "altLabel": "TargetSDK28",
-            "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"apk\\\\/[0-9]+\\\\/target28\",\"filterByLinkText\":false,\"skipSort\":false,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":false,\"defaultPseudoVersioningMethod\":\"APKLinkHash\",\"trackOnly\":false,\"versionExtractionRegEx\":\"[0-9]+\\\\.[0-9]+\\\\.[0-9]+\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"\",\"supportFixedAPKURL\":false}"
+            "altLabel": "正式版 TargetSdk28",
+            "additionalSettings": "{\"customLinkFilterRegex\":\"apk\\\\/\\\\d+\\\\/target28\\\\/?$\"}"
         }
     ],
-    "icon": "https://mt2.cn/logo.png",
+    "icon": "https://mt.cc/logo.png",
     "categories": [
         "file_manager",
         "utilities"
